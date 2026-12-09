@@ -106,7 +106,7 @@ nav.main a:hover{color:var(--ink)}
 .site-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center}
 .phones{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
 .phone{width:min(210px,30%);min-width:150px;padding:8px;border-radius:26px;background:#05080e;border:1px solid var(--line)}
-.phone img{border-radius:18px;width:100%}
+.phone img{border-radius:18px;width:100%;height:auto}
 .feat{display:grid;gap:12px;margin-top:8px}
 .feat div{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;font-size:.92rem;color:var(--ink-2)}
 .feat b{font-family:var(--mono);color:var(--accent);font-weight:500}
