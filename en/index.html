@@ -1,327 +1,177 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>IKTINOS · Building design software: architecture, structure, MEP</title>
-<meta name="description" content="IKTINOS keeps one model for the whole building: plan, 3D, structure to EN 1998-1, MEP, energy and the construction site. Development release.">
+<title>IKTINOS · Building design software: architecture, MEP, quantities</title>
+<meta name="description" content="IKTINOS keeps the whole building in one model: architecture, building services, materials and quantities. See three buildings made in the program. Beta version.">
 <link rel="canonical" href="https://iktinos.eu/en/">
 <link rel="alternate" hreflang="el" href="https://iktinos.eu/">
 <link rel="alternate" hreflang="en" href="https://iktinos.eu/en/">
 <link rel="alternate" hreflang="x-default" href="https://iktinos.eu/en/">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://iktinos.eu/en/">
-<meta property="og:title" content="IKTINOS · Architecture, structure and MEP in one model">
-<meta property="og:description" content="From floor plan to formwork, to the networks and to the site. One model for the whole building.">
-<meta property="og:image" content="https://iktinos.eu/img/intro_poster.jpg">
-<meta property="og:site_name" content="IKTINOS">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="800">
-<meta property="og:image:alt" content="IKTINOS: floor plan and 3D building model">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IKTINOS · Architecture, structure and MEP in one model">
-<meta name="twitter:description" content="From floor plan to formwork, to the networks and to the site. One model for the whole building.">
-<meta name="twitter:image" content="https://iktinos.eu/img/intro_poster.jpg">
-<meta property="og:locale" content="en_GB">
-<meta property="og:locale:alternate" content="el_GR">
-<meta name="theme-color" content="#0a1220">
-<link rel="icon" type="image/png" href="../img/mark.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="../site.css?v=2">
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "Organization",
-   "@id": "https://iktinos.eu/#org",
-   "name": "IKTINOS",
-   "url": "https://iktinos.eu/",
-   "logo": "https://iktinos.eu/img/mark.png",
-   "email": "info@iktinos.eu"
-  },
-  {
-   "@type": "WebSite",
-   "@id": "https://iktinos.eu/#site",
-   "name": "IKTINOS",
-   "url": "https://iktinos.eu/",
-   "inLanguage": [
-    "el",
-    "en"
-   ],
-   "publisher": {
-    "@id": "https://iktinos.eu/#org"
-   }
-  },
-  {
-   "@type": "SoftwareApplication",
-   "@id": "https://iktinos.eu/#app",
-   "name": "IKTINOS",
-   "url": "https://iktinos.eu/en/",
-   "applicationCategory": "DesignApplication",
-   "operatingSystem": "Windows, Android",
-   "inLanguage": [
-    "el",
-    "en"
-   ],
-   "description": "Building design software that keeps one model for the whole building: plan, 3D, structure to EN 1998-1, MEP, energy check and the construction site. Beta release, in development.",
-   "image": "https://iktinos.eu/img/intro_poster.jpg",
-   "publisher": {
-    "@id": "https://iktinos.eu/#org"
-   }
-  },
-  {
-   "@type": "VideoObject",
-   "name": "A house from scratch, in the order it is built",
-   "description": "Screen recording of IKTINOS: walls, openings, slab, upper floor, stair and tiled roof, from floor plan to 3D.",
-   "thumbnailUrl": "https://iktinos.eu/img/toixoi_poster.jpg",
-   "contentUrl": "https://iktinos.eu/img/toixoi.mp4",
-   "uploadDate": "2026-11-24T23:27:23Z",
-   "duration": "PT1M17S",
-   "inLanguage": "en"
-  }
- ]
-}
-</script>
-</head>
-<body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#top"><img src="../img/mark.png" alt=""><b>IKTINOS</b></a>
-    <span class="chip">DEVELOPMENT RELEASE</span>
-    <nav class="main" aria-label="Main menu"><a href="#projects">Projects</a><a href="#checks">Checks</a><a href="#toixoi">Topics</a><a href="#stadia">Stages</a><a href="#site">IKTINOS SITE</a></nav>
-    <div class="lang" aria-label="Language"><a href="../" hreflang="el" lang="el">ΕΛ</a><span aria-current="true">EN</span></div>
-    <a class="btn primary" href="#beta">Trial access</a>
-  </div>
-</header>
-<div class="strip"><div class="wrap">
-  <span>MODEL: <b>ONE</b> · 2D ↔ 3D</span><span>EN 1998-1 + GREEK NATIONAL ANNEX</span><span>TOTEE 20701</span><span>IFC4 · DXF · PDF</span><span>TESTS: <b>3,800+</b> AUTOMATED</span>
-</div></div>
+<meta property="og:type" content="website"><meta property="og:url" content="https://iktinos.eu/en/"><meta property="og:site_name" content="IKTINOS">
+<meta property="og:title" content="IKTINOS · One model for the whole building"><meta property="og:description" content="IKTINOS keeps the whole building in one model: architecture, building services, materials and quantities. See three buildings made in the program. Beta version.">
+<meta property="og:image" content="https://iktinos.eu/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Three-storey apartment building designed in IKTINOS"><meta property="og:locale" content="en_GB"><meta property="og:locale:alternate" content="el_GR">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="IKTINOS · One model for the whole building">
+<meta name="twitter:description" content="IKTINOS keeps the whole building in one model: architecture, building services, materials and quantities. See three buildings made in the program. Beta version."><meta name="twitter:image" content="https://iktinos.eu/img/og.jpg">
+<meta name="theme-color" content="#0f1210"><link rel="icon" type="image/png" href="../img/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://iktinos.eu/#org", "name": "IKTINOS", "url": "https://iktinos.eu/", "logo": "https://iktinos.eu/img/mark.png", "email": "info@iktinos.eu"}, {"@type": "WebSite", "@id": "https://iktinos.eu/#site", "name": "IKTINOS", "url": "https://iktinos.eu/", "inLanguage": ["el", "en"], "publisher": {"@id": "https://iktinos.eu/#org"}}, {"@type": "SoftwareApplication", "@id": "https://iktinos.eu/#app", "name": "IKTINOS", "applicationCategory": "DesignApplication", "operatingSystem": "Windows", "description": "IKTINOS keeps the whole building in one model: architecture, building services, materials and quantities. See three buildings made in the program. Beta version.", "url": "https://iktinos.eu/en/", "image": "https://iktinos.eu/img/og.jpg", "publisher": {"@id": "https://iktinos.eu/#org"}}]}</script>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}.wrap{max-width:var(--w,1180px);margin:0 auto;padding:0 24px}
+h1,h2,h3{text-wrap:balance;margin:0}p{margin:0}figure{margin:0}ul{list-style:none;margin:0;padding:0}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tasks li{display:flex;gap:16px;justify-content:space-between;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+.tasks b{font-weight:600}.tasks p{color:var(--muted);font-size:.92em;margin-top:2px}
+.tasks em{font-style:normal;font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;padding:3px 8px;border:1px solid currentColor;border-radius:var(--r,2px);color:var(--ok)}
+.tasks .s-inprogress em,.tasks .s-check em{color:var(--warn)}.tasks .s-next em{color:var(--muted)}
+.phones{display:flex;gap:14px}.phones img{width:30%;border-radius:14px;border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-<main id="top">
-  <div class="opener">
-    <video id="opener-video" autoplay muted playsinline preload="auto" poster="../img/intro_poster.jpg" src="../img/intro_loop.mp4" aria-label="An olive grove in Greece: a hand draws the temple of the logo, which becomes the IKTINOS start page"></video>
-    <div class="over"><div class="wrap"><p>One line in an olive grove. One building, down to the last pipe.</p><span class="t">FROM THE IKTINOS FILM · PAXOS, CC0</span></div></div>
-  </div>
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <span class="label">Architecture · Structure · MEP · Energy · Site</span>
-        <h1>From the floor plan to the <span class="hl">formwork</span>, the networks and the site.</h1>
-        <p class="lede">IKTINOS keeps one model for the whole building. The plan, the 3D view, the structure to Eurocode 8, the MEP networks and the energy check all read the same drawing, and every change can be undone.</p>
-        <div class="pills"><span>2D ↔ 3D</span><span>Clash detection</span><span>ΣMRc ≥ 1.30 ΣMRb</span><span>KENAK</span><span>Geodesic domes</span></div>
-        <div class="ctas"><a class="btn primary" href="#beta">Request trial access</a><a class="btn ghost" href="#toixoi">Watch the video</a></div>
-      </div>
+:root{--bg:#0f1210;--ink:#f1ede4;--muted:#a3a79c;--line:#2c322d;--accent:#d9a441;--ok:#8fcf9f;--warn:#e9b45c;--card:#171b18;
+--sans:'Manrope',system-ui,sans-serif;--serif:'GFS Didot',Georgia,serif;--r:99px;--w:1280px}
+.top{position:absolute;inset:0 0 auto 0;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:22px 32px}
+.brand{display:flex;gap:10px;align-items:center;font-weight:800;letter-spacing:.2em;font-size:.9rem}.brand img{width:26px;filter:brightness(0) invert(1)}
+.top a.cta{border:1px solid rgba(255,255,255,.6);padding:9px 18px;border-radius:99px;text-decoration:none;font-size:.85rem;backdrop-filter:blur(6px)}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,18,16,.55) 0,rgba(15,18,16,0) 30%,rgba(15,18,16,.2) 55%,var(--bg) 100%)}
+.hero .in{position:relative;z-index:2;padding:0 32px 56px;max-width:900px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,6.4vw,5.6rem);line-height:1}
+.hero p{font-size:1.15rem;max-width:52ch;margin:18px 0 26px;color:#dedace}
+.btn{display:inline-block;background:var(--accent);color:#15130c;padding:14px 26px;border-radius:99px;font-weight:700;text-decoration:none}
+.btn:hover{background:#efc063}
+.eyebrow{font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.nums{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border-block:1px solid var(--line)}
+.num{background:var(--bg);padding:26px 22px}.num b{font-family:var(--serif);font-size:2.6rem;font-weight:400;display:block;line-height:1.1}.num span{display:block;font-weight:600;font-size:.9rem}.num small{color:var(--muted);font-size:.78rem}
+section.blk{padding:88px 0 0}.blk>.wrap>h2,.hd h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4vw,3.2rem);line-height:1.08;margin:10px 0 12px}
+.hd p{color:var(--muted);max-width:62ch}
+.bld{margin-top:72px}.bld .big{position:relative}.bld .big img{width:100%;aspect-ratio:16/8;object-fit:cover;border-radius:6px}
+.bld .cap{display:grid;grid-template-columns:5fr 7fr;gap:48px;margin-top:28px}.bld h3{font-family:var(--serif);font-weight:400;font-size:2.2rem;line-height:1.1}.bld .cap p{color:var(--muted);margin-top:10px}
+.bf{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 24px}.bf b{font-size:1.5rem;font-weight:700;display:block}.bf span{font-size:.8rem;color:var(--muted)}
+.strip{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:28px}.strip figure img{aspect-ratio:16/10;object-fit:cover;border-radius:4px;background:#fff}
+figcaption{font-size:.76rem;color:var(--muted);padding-top:6px}
+.tgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:40px;align-items:start}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:200px 1fr;gap:18px;align-items:center;padding:0 18px 0 0}summary::-webkit-details-marker{display:none}
+summary img{width:200px;height:124px;object-fit:cover;background:#fff}summary b{font-size:1.1rem;display:block}summary span{font-size:.85rem;color:var(--muted)}summary i{font-style:normal;color:var(--accent);font-size:.78rem;font-weight:700}
+details[open] summary{border-bottom:1px solid var(--line)}details .tasks{padding:4px 20px 14px}details .tasks li:first-child{border:0}.note{margin:14px 20px 0;padding:12px 14px;border-left:3px solid var(--warn);background:#221d12;font-size:.9rem;color:#e6dcc6}
+.lib{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:36px;align-items:center}.lib img{border-radius:6px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.chips li{border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:.88rem}.chips b{color:var(--accent);margin-left:6px}
+.rules,.siteapp{padding:88px 0 0}.rules h2,.siteapp h2,.access h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,3.4vw,2.7rem);line-height:1.1;margin-bottom:12px}
+.rules p,.siteapp p{color:var(--muted);max-width:66ch}.grades{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:26px 0;border-radius:8px;overflow:hidden}
+.grades li{background:var(--card);padding:18px}.grades b{font-family:var(--serif);font-size:2.2rem;font-weight:400;display:block}.grades span{font-size:.8rem;color:var(--muted)}.fine{font-size:.82rem}
+.siteapp .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.access{margin-top:96px;padding:88px 0;background:#1a1711;border-top:1px solid var(--line);text-align:center}.access p{color:var(--muted);max-width:56ch;margin:0 auto}.access .btn{margin:24px 0 12px}.mail strong{color:var(--ink)}
+footer{padding:26px 32px;font-size:.78rem;color:var(--muted);border-top:1px solid var(--line)}
+@media(max-width:900px){.nums{grid-template-columns:1fr 1fr}.bld .cap,.tgrid,.lib,.siteapp .wrap{grid-template-columns:1fr;gap:24px}.strip{grid-template-columns:1fr 1fr}.grades{grid-template-columns:1fr 1fr}
+summary{grid-template-columns:110px 1fr}summary img{width:110px;height:90px}.hero .in,.top{padding-inline:20px}section.blk,.rules,.siteapp{padding-top:60px}}
 
-      <div class="vp" id="projects">
-        <div class="vp-head">
-          <div class="tabs" role="group" aria-label="Project">
-            <button type="button" id="t-villa" aria-pressed="true" data-p="villa">S12 · Villa</button>
-            <button type="button" id="t-dome" aria-pressed="false" data-p="dome">S13 · Dome</button>
-            <button type="button" id="t-off" aria-pressed="false" data-p="off">S14 · Offices</button>
-          </div>
-          <div class="views" role="group" aria-label="View" id="views"></div>
-        </div>
-        <div class="vp-body">
-          <img id="vp-img" src="../img/villa.webp" alt="3D model of a villa in IKTINOS" width="1600" height="1000">
-          <span class="scale" id="vp-scale">3D · IKTINOS</span>
-          <span class="coords" id="vp-cap"></span>
-        </div>
-        <div class="insp" id="insp"></div>
-        <div class="vp-note">Every image and value comes from the S12–S14 models, which open from “Open sample”. The screenshots show the Greek interface.</div>
-      </div>
-    </div>
-  </section>
-
-  <section id="checks" style="padding-top:0">
-    <div class="wrap">
-      <div class="head">
-        <span class="label">Quality gate</span>
-        <h2>The same check on every project</h2>
-        <p>IKTINOS checks every project with the same rules and shows the problem on the plan. The values are after the “Analyse structure” command.</p>
-      </div>
-      <div class="tablewrap"><table class="checks">
-        <thead><tr><th>Check</th><th>S12 villa</th><th>S13 dome</th><th>S14 offices</th></tr></thead>
-        <tbody>
-          <tr><td>Joints ΣMRc / ΣMRb ≥ 1.30, including the top storey</td><td class="n ok">51 / 51 · min. 1.33</td><td class="n ok">66 / 66 · min. 1.30</td><td class="n ok">32 / 32 · min. 1.31</td></tr>
-          <tr><td>Water supply: cold and hot in one network</td><td class="n ok">yes</td><td class="n ok">yes</td><td class="n ok">yes</td></tr>
-          <tr><td>Save → close → reopen without loss</td><td class="n ok">yes</td><td class="n ok">yes</td><td class="n ok">yes</td></tr>
-        </tbody>
-      </table></div>
-    </div>
-  </section>
-
-<!-- THEMES:START -->
-  <div class="wrap themes-layout"><nav class="side" aria-label="Topics"><span class="label">Topics</span><a href="#toixoi" data-for="toixoi"><span class="no">01</span><b>Walls, storey, roof</b><span class="cnt"><i class="ok" title="Available">8</i></span></a><a href="#statika" data-for="statika"><span class="no">02</span><b>Structure</b><span class="cnt"><i class="ok" title="Available">5</i><i class="wip" title="In progress">1</i><i class="next" title="Next stage">2</i></span></a><a href="#ydravlika" data-for="ydravlika"><span class="no">03</span><b>Plumbing</b><span class="cnt"><i class="ok" title="Available">4</i><i class="next" title="Next stage">2</i></span></a><a href="#ilektrologika" data-for="ilektrologika"><span class="no">04</span><b>Electrical</b><span class="cnt"><i class="ok" title="Available">6</i></span></a><a href="#fotismos" data-for="fotismos"><span class="no">05</span><b>Lighting</b><span class="cnt"><i class="ok" title="Available">4</i></span></a><a href="#thermansi" data-for="thermansi"><span class="no">06</span><b>Heating</b><span class="cnt"><i class="ok" title="Available">6</i></span></a><a href="#stoudio" data-for="stoudio"><span class="no">07</span><b>Kitchen Studio</b><span class="cnt"><i class="ok" title="Available">4</i><i class="next" title="Next stage">1</i></span></a><a href="#ylika" data-for="ylika"><span class="no">08</span><b>Materials</b><span class="cnt"><i class="ok" title="Available">5</i></span></a><a href="#ergolavos" data-for="ergolavos"><span class="no">09</span><b>Contractor and renovation</b><span class="cnt"><i class="ok" title="Available">3</i><i class="wip" title="In progress">1</i></span></a><a href="#epimetrisi" data-for="epimetrisi"><span class="no">10</span><b>Materials per work item</b><span class="cnt"><i class="ok" title="Available">3</i></span></a><a href="#ti-einai" data-for="ti-einai"><span class="no">11</span><b>What IKTINOS is</b><span class="cnt"><i class="ok" title="Available">8</i></span></a><span class="legend"><span class="stg ok">Available</span><span class="stg wip">In progress</span><span class="stg next">Next stage</span></span></nav><div class="themes-main">
-  <section id="toixoi" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Topic 1 · Walls, storey, roof</span><h2>A house from scratch, in the order it is built</h2></div>
-      <div class="theme-stack"><div class="theme-media"><video controls playsinline preload="metadata" poster="../img/toixoi_poster.jpg" src="../img/toixoi.mp4" aria-label="A house from scratch, in the order it is built"></video></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Task</th><th>Where in the program</th><th>Rule · source</th><th>Stage</th></tr></thead><tbody><tr class="ok" data-t="0"><td data-h="Task"><button type="button"><b>New wall build-up</b><i>0:00</i></button><span class="d">Stone exposed outside, plaster inside only; with or without plaster or insulation — the wall thickness follows.</span></td><td data-h="Where in the program" class="w">Wall ▾ ▸ Wall type ▸ ＋ New build-up</td><td data-h="Rule · source" class="r">λ per layer from TOTEE 20701-2</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok" data-t="5"><td data-h="Task"><button type="button"><b>One type outside, one inside</b><i>0:05</i></button><span class="d">Chosen before drawing; the outline by clicking corners, inner walls in 13 cm brick without changing again.</span></td><td data-h="Where in the program" class="w">Wall ▾ ▸ Wall type</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok" data-t="18"><td data-h="Task"><button type="button"><b>Doors and windows</b><i>0:18</i></button><span class="d">Entrance, inner doors, windows by clicking on the wall; frame material and glazing in sub-menus.</span></td><td data-h="Where in the program" class="w">Construction ▸ Openings</td><td data-h="Rule · source" class="r">glazing per TOTEE 20701-1</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok" data-t="26"><td data-h="Task"><button type="button"><b>Assistant ▸ Complete with a slab</b><i>0:26</i></button><span class="d">Slab, floors, ceilings and flat roof in one command and one undo. You choose, the Assistant helps; an AI connection is optional.</span></td><td data-h="Where in the program" class="w">Project ▸ Complete building…</td><td data-h="Rule · source" class="r">IKTINOS local rules</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok" data-t="31"><td data-h="Task"><button type="button"><b>The storey rises by itself</b><i>0:31</i></button><span class="d">Outer walls go up; two rooms, a balcony, a timber pergola. The roof moves to the top of the new storey.</span></td><td data-h="Where in the program" class="w">Project ▸ Storeys ▸ Storey</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok" data-t="54"><td data-h="Task"><button type="button"><b>Stair with a “ghost”</b><i>0:54</i></button><span class="d">The stair follows the cursor before it is placed: type, risers and height show before the click.</span></td><td data-h="Where in the program" class="w">Construction ▸ Stair·Ramp ▸ Stair</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok" data-t="58"><td data-h="Task"><button type="button"><b>Tiled roof and 3D</b><i>0:58</i></button><span class="d">A second Complete with a tiled roof; timber and roof insulation from Properties.</span></td><td data-h="Where in the program" class="w">Project ▸ Complete building…</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok" data-img="../img/geodesic.webp"><td data-h="Task"><button type="button"><b>Domes and geodesic frame</b></button><span class="d">A dome by clicking its centre or on top of other domes; V1–V8 frame from the dome&#x27;s Properties, glass shell.</span></td><td data-h="Where in the program" class="w">Construction ▸ Shell ▸ Bio-Spectre domes</td><td data-h="Rule · source" class="r">class-I geodesic sphere (icosahedron)</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr></tbody></table></div><p class="fine">A recording of the real program; the clock counts program time. Click a task = the video jumps there.</p></div>
-    </div>
-  </section>
-  <section id="statika" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Topic 2 · Structure</span><h2>What it does by itself, what the engineer changes</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="../img/oplismos_kolona_tab3.webp" alt="What it does by itself, what the engineer changes" loading="lazy" data-swap width="1100" height="720"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Task</th><th>Where in the program</th><th>Rule · source</th><th>Stage</th></tr></thead><tbody><tr class="ok" data-img="../img/frame.webp"><td data-h="Task"><button type="button"><b>Compute the frame</b></button><span class="d">Columns, beams and footings from the walls, in one command.</span></td><td data-h="Where in the program" class="w">Construction ▸ Structural frame ▸ Compute frame</td><td data-h="Rule · source" class="r">EN 1998-1 + Greek annex</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok" data-img="../img/oplismos_kolona_tab2.webp"><td data-h="Task"><button type="button"><b>Member check</b></button><span class="d">N, V, M per combination; utilisation bars for bending, shear, deflection, slenderness.</span></td><td data-h="Where in the program" class="w">Column / beam Properties ▸ Details / Analysis</td><td data-h="Rule · source" class="r">EN 1992-1-1</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok" data-img="../img/oplismos_kolona_tab3.webp"><td data-h="Task"><button type="button"><b>Bars and stirrups</b></button><span class="d">Bars per side, spacing in the critical zone; perimeter, double, “H”, diamond — the legs count in shear.</span></td><td data-h="Where in the program" class="w">Member check ▸ Reinforcement</td><td data-h="Rule · source" class="r">EN 1992-1-1 §9.2.2</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok" data-img="../img/oplismos_dokos_tab3.webp"><td data-h="Task"><button type="button"><b>Change section and bars</b></button><span class="d">The engineer changes sizes and bars; the check reruns at once, “Apply” in one undo.</span></td><td data-h="Where in the program" class="w">Construction ▸ Structural frame ▸ Sections</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok" data-img="../img/formwork.webp"><td data-h="Task"><button type="button"><b>Joints and formwork</b></button><span class="d">Capacity design of joints ΣMRc ≥ 1.30·ΣMRb, also at the top; formwork sheet as PDF.</span></td><td data-h="Where in the program" class="w">Structural analysis… · right-click ▸ Formwork sheet (PDF)</td><td data-h="Rule · source" class="r">EN 1998-1 §4.4.2.3</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="wip"><td data-h="Task"><b>Extra bars, computed</b><span class="d">Column: added bars; beam: top at supports, bottom in the span, with length.</span></td><td data-h="Where in the program" class="w">Member check ▸ Reinforcement</td><td data-h="Rule · source" class="r">EN 1992-1-1</td><td data-h="Stage"><span class="stg wip">In progress</span></td></tr><tr class="next"><td data-h="Task"><b>Joints and load analysis in the same window</b><span class="d">As sub-menus of “Member check”.</span></td><td data-h="Where in the program" class="w">Member check</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg next">Next stage</span></td></tr><tr class="next"><td data-h="Task"><b>Skewed axis</b><span class="d">Column rotated by θ, local u / v axes, beams at an angle; the analysis already reads the rotation.</span></td><td data-h="Where in the program" class="w">Column Properties</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg next">Next stage</span></td></tr></tbody></table></div></div>
-    </div>
-  </section>
-  <section id="ydravlika" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Topic 3 · Plumbing</span><h2>Water supply and drainage on the plan</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="../img/villa_plan_mep.webp" alt="Water supply and drainage on the plan" loading="lazy" data-swap width="1200" height="1392"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Task</th><th>Where in the program</th><th>Rule · source</th><th>Stage</th></tr></thead><tbody><tr class="ok"><td data-h="Task"><b>Fixtures</b><span class="d">WC, basin, shower, bath, sink, washers, electric or solar water heater.</span></td><td data-h="Where in the program" class="w">Mechanical ▸ Water supply</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Supply in one network</b><span class="d">Cold and hot routed together, per storey, from the fixture positions.</span></td><td data-h="Where in the program" class="w">Mechanical ▸ Water supply</td><td data-h="Rule · source" class="r">layout pre-design — not an EN 806-3 hydraulic calculation</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Drainage with fall</b><span class="d">Branches Ø40 / 50 / 100 at 2 % towards the stack; stack Ø100 up to 4 l/s, else Ø125; floor drain, manhole.</span></td><td data-h="Where in the program" class="w">Mechanical ▸ Drainage</td><td data-h="Rule · source" class="r">EN 12056-2, system I</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Clashes and sleeves</b><span class="d">Click a row = the plan zooms to it with a red mark.</span></td><td data-h="Where in the program" class="w">Lists ▸ Clashes / Sleeves</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="next"><td data-h="Task"><b>Suggested fix per clash</b><span class="d">For each kind of clash, a proposed fix.</span></td><td data-h="Where in the program" class="w">Lists ▸ Clashes</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg next">Next stage</span></td></tr><tr class="next"><td data-h="Task"><b>Explanation per connection</b><span class="d">Diameter, fall and reason for each connection.</span></td><td data-h="Where in the program" class="w">Mechanical ▸ Drainage</td><td data-h="Rule · source" class="r">EN 12056-2</td><td data-h="Stage"><span class="stg next">Next stage</span></td></tr></tbody></table></div></div>
-    </div>
-  </section>
-  <section id="ilektrologika" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Topic 4 · Electrical</span><h2>Points, circuits, panels, supplies</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="../img/villa_mep.webp" alt="Points, circuits, panels, supplies" loading="lazy" data-swap width="1200" height="771"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Task</th><th>Where in the program</th><th>Rule · source</th><th>Stage</th></tr></thead><tbody><tr class="ok"><td data-h="Task"><b>Points and circuits</b><span class="d">Sockets, switches, dimmers, blind switch; circuit renumbering.</span></td><td data-h="Where in the program" class="w">Electrical ▸ Power·panels</td><td data-h="Rule · source" class="r">lighting 10 A / 1.5 mm² ≤ 10 points · sockets 16 A / 2.5 mm² ≤ 6 — HD 60364</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Panels per storey</b><span class="d">Main panel, storey sub-panels automatically, conduit map.</span></td><td data-h="Where in the program" class="w">Electrical ▸ Power·panels</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Equipment supplies</b><span class="d">Boiler, heat pump, pool plant room.</span></td><td data-h="Where in the program" class="w">Electrical ▸ Supplies</td><td data-h="Rule · source" class="r">pool: HD 60364-7-702</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Low voltage</b><span class="d">RJ45, TV / SAT, ceiling Wi-Fi, rack.</span></td><td data-h="Where in the program" class="w">Electrical ▸ Low voltage (data·TV)</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>KNX control system</b><span class="d">The client&#x27;s choice, conventional On/Off by default; with KNX switches become bus push buttons, DALI-2 luminaires on a gateway.</span></td><td data-h="Where in the program" class="w">“Electrical board” tab ▸ Control system</td><td data-h="Rule · source" class="r">KNX (EN 50090); bus limits for engineer review</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Analysis and cost</b><span class="d">Electrical drawing and cost.</span></td><td data-h="Where in the program" class="w">Electrical ▸ Electrical analysis</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr></tbody></table></div></div>
-    </div>
-  </section>
-  <section id="fotismos" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Topic 5 · Lighting</span><h2>Intensity and direction, set in the building</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="../img/02_3d.webp" alt="Intensity and direction, set in the building" loading="lazy" data-swap width="1400" height="900"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Task</th><th>Where in the program</th><th>Rule · source</th><th>Stage</th></tr></thead><tbody><tr class="ok"><td data-h="Task"><b>Luminaires</b><span class="d">Ceiling, recessed, spot, wall light, wall washer, hidden LED strip.</span></td><td data-h="Where in the program" class="w">Electrical ▸ Lighting</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Intensity and colour</b><span class="d">Luminous flux (lm), temperature (K), beam, dimming.</span></td><td data-h="Where in the program" class="w">Luminaire Properties</td><td data-h="Rule · source" class="r">from the maker&#x27;s data sheet only — no assumed values</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Spot aim</b><span class="d">Tilt and bearing from the lighting window, not the fitting; a list of aims to copy.</span></td><td data-h="Where in the program" class="w">Electrical ▸ Lighting ▸ Project lights</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Light per room</b><span class="d">Set the project&#x27;s lights per room, in 3D.</span></td><td data-h="Where in the program" class="w">Electrical ▸ Lighting ▸ Project lights per room…</td><td data-h="Rule · source" class="r">not a lighting design study</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr></tbody></table></div></div>
-    </div>
-  </section>
-  <section id="thermansi" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Topic 6 · Heating</span><h2>Underfloor, radiators or fan coils</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="../img/05_mep.webp" alt="Underfloor, radiators or fan coils" loading="lazy" data-swap width="1600" height="1000"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Task</th><th>Where in the program</th><th>Rule · source</th><th>Stage</th></tr></thead><tbody><tr class="ok"><td data-h="Task"><b>Choose the system</b><span class="d">Underfloor, radiators or fan coils; source: boiler or heat pump.</span></td><td data-h="Where in the program" class="w">Mechanical ▸ Heating ▸ Heating system</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>In every room, automatically</b><span class="d">Radiators or fan coils in each room; fan coils in Cooling too.</span></td><td data-h="Where in the program" class="w">Mechanical ▸ Heating</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Underfloor</b><span class="d">Loop spacing, manifolds, loops per room; lengths from the geometry.</span></td><td data-h="Where in the program" class="w">Mechanical ▸ Heating ▸ Underfloor loop spacing…</td><td data-h="Rule · source" class="r">spacing set by the user</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Distribution</b><span class="d">Two-pipe with branches or manifolds per storey.</span></td><td data-h="Where in the program" class="w">Mechanical ▸ Heating ▸ Distribution</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Temperatures and indicative output</b><span class="d">Design temperatures per project, indicative output.</span></td><td data-h="Where in the program" class="w">Mechanical ▸ Heating</td><td data-h="Rule · source" class="r">indicative — not an EN 12831-1 heating study</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Sun and wind</b><span class="d">Sun hours and shading per window, local wind, balconies.</span></td><td data-h="Where in the program" class="w">Drawings ▸ Sun and wind</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr></tbody></table></div></div>
-    </div>
-  </section>
-  <section id="stoudio" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Topic 7 · Kitchen Studio</span><h2>Choices change, Properties alongside</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="../img/studio_kouzina_1.webp" alt="Choices change, Properties alongside" loading="lazy" data-swap width="1400" height="875"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Task</th><th>Where in the program</th><th>Rule · source</th><th>Stage</th></tr></thead><tbody><tr class="ok" data-img="../img/studio_kouzina_1.webp"><td data-h="Task"><button type="button"><b>Separate 3D Studio</b></button><span class="d">Pick a room on the plan; the project does not change until “Apply”.</span></td><td data-h="Where in the program" class="w">Kitchen·wardrobe ▸ Kitchen·bath ▸ Kitchen Studio 3D…</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok" data-img="../img/studio_kouzina_2.webp"><td data-h="Task"><button type="button"><b>Choices with pictures</b></button><span class="d">Fronts, colours, worktop, hardware, splashback tile.</span></td><td data-h="Where in the program" class="w">Studio</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok" data-img="../img/studio_kouzina_3.webp"><td data-h="Task"><button type="button"><b>Island and windows</b></button><span class="d">The kitchen follows the room&#x27;s windows; island with stools; applied in one undo.</span></td><td data-h="Where in the program" class="w">Studio</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Bathroom Studio</b><span class="d">The same flow for the bathroom.</span></td><td data-h="Where in the program" class="w">Kitchen·wardrobe ▸ Kitchen·bath ▸ Bathroom Studio 3D…</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="next"><td data-h="Task"><b>The kitchen as a group</b><span class="d">After “Apply” it moves as one; “Explode” to work on each piece — furniture too.</span></td><td data-h="Where in the program" class="w">Studio</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg next">Next stage</span></td></tr></tbody></table></div></div>
-    </div>
-  </section>
-  <section id="ylika" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Topic 8 · Materials</span><h2>Material from a photo, joints, laying pattern</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="../img/ylika_vivliothiki.webp" alt="Material from a photo, joints, laying pattern" loading="lazy" data-swap width="900" height="600"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Task</th><th>Where in the program</th><th>Rule · source</th><th>Stage</th></tr></thead><tbody><tr class="ok"><td data-h="Task"><b>Material library</b><span class="d">A small window beside the 3D: categories, search, whole wall or one face.</span></td><td data-h="Where in the program" class="w">Library ▸ Materials ▸ Material on selection…</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Material from a photo</b><span class="d">Stone, wood, tile from a JPG / PNG at real width and height; travels inside the project.</span></td><td data-h="Where in the program" class="w">Edit material ▸ Image…</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Joints</b><span class="d">Joint width in mm and joint colour, tile size.</span></td><td data-h="Where in the program" class="w">Edit material ▸ With pattern</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Laying pattern</b><span class="d">Grid, half bond (brick), third bond (boards); 0° / 90°; rubble, ashlar, polygonal, flagstone.</span></td><td data-h="Where in the program" class="w">Edit material ▸ Pattern · Row offset</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Wood</b><span class="d">Boards with grain or continuous grain (melamine).</span></td><td data-h="Where in the program" class="w">Edit material ▸ Pattern</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr></tbody></table></div></div>
-    </div>
-  </section>
-  <section id="ergolavos" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Topic 9 · Contractor and renovation</span><h2>Plan and 3D together, insulation, existing and new</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="../img/ergolavos_2d3d.webp" alt="Plan and 3D together, insulation, existing and new" loading="lazy" data-swap width="1280" height="952"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Task</th><th>Where in the program</th><th>Rule · source</th><th>Stage</th></tr></thead><tbody><tr class="ok" data-img="../img/ergolavos_2d3d.webp"><td data-h="Task"><button type="button"><b>2D + 3D together</b></button><span class="d">One button next to 2D / 3D: a change on the plan shows at once on the building.</span></td><td data-h="Where in the program" class="w">“2D + 3D together” button</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok" data-img="../img/ergolavos_monoseis.webp"><td data-h="Task"><button type="button"><b>Insulation per surface</b></button><span class="d">Thermal insulation and waterproofing per category, thickness, m² from the drawing.</span></td><td data-h="Where in the program" class="w">Energy ▸ Insulation</td><td data-h="Rule · source" class="r">λ from TOTEE 20701-2 Table 2</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok" data-img="../img/villa_plan.webp"><td data-h="Task"><button type="button"><b>Renovation: existing · demolition · new</b></button><span class="d">Each element has a phase; existing ones are not picked for moving.</span></td><td data-h="Where in the program" class="w">Project ▸ Phases (existing·demolition·new)</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="wip"><td data-h="Task"><b>Screed in Insulation</b><span class="d">A read-only row; quantities stay in Materials &amp; works.</span></td><td data-h="Where in the program" class="w">Energy ▸ Insulation</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg wip">In progress</span></td></tr></tbody></table></div></div>
-    </div>
-  </section>
-  <section id="epimetrisi" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Topic 10 · Materials per work item</span><h2>Works, materials, amounts and total from the same drawing</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="../img/04_takeoff.webp" alt="Works, materials, amounts and total from the same drawing" loading="lazy" data-swap width="1400" height="900"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Task</th><th>Where in the program</th><th>Rule · source</th><th>Stage</th></tr></thead><tbody><tr class="ok"><td data-h="Task"><b>Work take-off</b><span class="d">Per room, from the drawing.</span></td><td data-h="Where in the program" class="w">Drawings ▸ Take-offs·prices ▸ Work take-off</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Materials per trade</b><span class="d">For ordering and quoting; priced materials list to Excel.</span></td><td data-h="Where in the program" class="w">Drawings ▸ Take-offs·prices ▸ Materials per trade</td><td data-h="Rule · source" class="r">—</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Prices and quote</b><span class="d">Unit price set by the user, total, PDF with plans and quote.</span></td><td data-h="Where in the program" class="w">Drawings ▸ Take-offs·prices ▸ Prices quote…</td><td data-h="Rule · source" class="r">user&#x27;s prices</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr></tbody></table></div><h3 class="sub">Example table — HYPOTHETICAL amounts</h3><div class="tablewrap"><table class="checks hyp"><thead><tr><th>Work</th><th>Material</th><th>Quantity</th><th>Unit</th><th>€ / unit</th><th>€</th></tr></thead><tbody><tr><td>Stone masonry 52 cm</td><td>stone, mortar</td><td class="n">120</td><td>m²</td><td class="n">95</td><td class="n">11,400</td></tr><tr><td>Interior plaster</td><td>lime-cement mortar</td><td class="n">310</td><td>m²</td><td class="n">14</td><td class="n">4,340</td></tr><tr><td>Flat-roof insulation</td><td>XPS 10 cm</td><td class="n">95</td><td>m²</td><td class="n">22</td><td class="n">2,090</td></tr><tr><td>Floor screed 6 cm</td><td>cement screed</td><td class="n">140</td><td>m²</td><td class="n">12</td><td class="n">1,680</td></tr><tr><td>Drainage</td><td>PVC pipes Ø40–Ø100</td><td class="n">48</td><td>m</td><td class="n">18</td><td class="n">864</td></tr></tbody><tfoot><tr><td colspan="5">Total (hypothetical)</td><td class="n">20,374</td></tr></tfoot></table></div><p class="fine">Quantities and prices in this example are hypothetical. In the program quantities come from the drawing and you set the prices.</p></div>
-    </div>
-  </section>
-  <section id="ti-einai" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Topic 11 · What IKTINOS is</span><h2>One model for the whole building — in beta</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="../img/00_start.webp" alt="One model for the whole building — in beta" loading="lazy" data-swap width="1600" height="1000"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Task</th><th>Where in the program</th><th>Rule · source</th><th>Stage</th></tr></thead><tbody><tr class="ok"><td data-h="Task"><b>IFC exchange</b><span class="d">IFC export for engineers (BIM); IFC import with walls, openings, storeys.</span></td><td data-h="Where in the program" class="w">Drawings ▸ Export ▸ IFC · Project ▸ Import ▸ IFC</td><td data-h="Rule · source" class="r">IFC4</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr><tr class="ok"><td data-h="Task"><b>Engineer&#x27;s DXF and PDF</b><span class="d">DXF plans per storey; an engineer&#x27;s drawing (PDF / DXF) as underlay, walls from the underlay, survey DXF.</span></td><td data-h="Where in the program" class="w">Drawings ▸ Export ▸ DXF · Project ▸ Import</td><td data-h="Rule · source" class="r">DXF · PDF</td><td data-h="Stage"><span class="stg ok">Available</span></td></tr></tbody></table></div><h3 class="sub">The rules and how they are checked</h3><div class="tablewrap"><table class="checks"><thead><tr><th>Standard</th><th>What it covers</th><th>How it is supported and checked</th></tr></thead><tbody><tr><td class="n">ΤΟΤΕΕ 20701-1 / -2</td><td>material λ, element U, glazing</td><td>the TOTEE tables in the code, each value citing its table</td></tr><tr><td class="n">ΚΕΝΑΚ</td><td>thermal adequacy, energy certificate</td><td>Energy ▸ Thermal adequacy / Energy certificate; compared with a real study</td></tr><tr><td class="n">EN 1992-1-1</td><td>bending, shear, deflection, stirrups</td><td>Member check, per combination</td></tr><tr><td class="n">EN 1998-1 + ΕΘΠ</td><td>seismic, joint capacity design</td><td>the same check on every project (Quality gate table)</td></tr><tr><td class="n">EN 12056-2</td><td>drainage: discharge units, diameters, fall</td><td>each pipe cites its source</td></tr><tr><td class="n">ΕΛΟΤ HD 60364</td><td>circuits, pool (-7-702)</td><td>the program&#x27;s circuit rules</td></tr></tbody></table></div><p class="fine">Pre-design: every result is checked and signed by a licensed engineer. Over 3,800 automated tests run on every change to the program.</p><h3 class="sub" id="stadia">Staged development of IKTINOS</h3><div class="tablewrap"><table class="checks stages"><thead><tr><th>Stage</th><th>&nbsp;</th><th>What it includes</th></tr></thead><tbody><tr class="ok"><td class="n">01</td><td><b>Beta — today</b> <span class="stg ok">Available</span></td><td>Everything marked “Available” in the tables: Windows for the office, Android for the site, Greek and English.</td></tr><tr class="wip"><td class="n">02</td><td><b>Engineers&#x27; trial</b> <span class="stg wip">In progress</span></td><td>Engineers work real projects and we compare with their studies; everything marked “In progress”.</td></tr><tr class="next"><td class="n">03</td><td><b>Next tools</b> <span class="stg next">Next stage</span></td><td>Everything marked “Next stage”, in the order users ask for.</td></tr><tr class="next"><td class="n">04</td><td><b>Release</b> <span class="stg next">Next stage</span></td><td>The whole package — architecture, structure, MEP, energy, site — at one competitive price.</td></tr></tbody></table></div><p class="beta-note">IKTINOS is in beta, under development. If you are interested in a trial, let us know — form below.</p></div>
-    </div>
-  </section>
-  </div></div>
-
-
-<!-- THEMES:END -->
-
-  <section id="site" style="padding-top:0">
-    <div class="wrap site-grid">
-      <div style="display:grid;gap:16px">
-        <span class="label">IKTINOS SITE · Android</span>
-        <h2>The project on site, on your phone</h2>
-        <p>The IKTINOS construction-site app. The office sends the building read-only; the phone never changes the design, it sends observations.</p>
-        <div class="feat">
-          <div><b>01</b><span>Pair with the office by QR, one key per device, over the office WiFi.</span></div>
-          <div><b>02</b><span>Plan and 3D with your fingers, storey by storey.</span></div>
-          <div><b>03</b><span>Pins on the model with text, voice, photo and thermography from file.</span></div>
-          <div><b>04</b><span>Observations arrive in IKTINOS at the office (“Messages from the site”).</span></div>
-        </div>
-      </div>
-      <div class="phones">
-        <div class="phone"><img src="../img/site_1.webp" alt="IKTINOS SITE: floor plan" loading="lazy" width="412" height="870"></div>
-        <div class="phone"><img src="../img/site_2.webp" alt="IKTINOS SITE: pin card" loading="lazy" width="412" height="870"></div>
-        <div class="phone"><img src="../img/site_3.webp" alt="IKTINOS SITE: 3D" loading="lazy" width="412" height="870"></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="beta" style="padding-top:0">
-    <div class="wrap beta">
-      <div style="display:grid;gap:16px">
-        <span class="label">Trial programme</span>
-        <h2>Designed in Greece, for European projects</h2>
-        <p>The trial release is the current development release. Use it alongside the software you already have and check every result before you submit it.</p>
-        <ul><li>Interface in English and Greek.</li><li>14 sample projects, or your own drawings in PDF / DXF.</li><li>Windows for the office, Android for the site.</li></ul>
-      </div>
-      <form id="beta-form" novalidate>
-        <label for="f-name">Full name<input id="f-name" autocomplete="name"></label>
-        <label for="f-mail">Email<input id="f-mail" type="email" autocomplete="email"></label>
-        <label for="f-role">Profession<select id="f-role"><option>Architect</option><option>Civil / structural engineer</option><option>Mechanical / electrical engineer</option><option>Design office / contractor</option><option>Student / researcher</option></select></label>
-        <button class="btn primary" type="submit" id="f-send">Request access</button>
-        <p class="msg" id="f-note">Requests are sent by email to <a href="mailto:info@iktinos.eu">info@iktinos.eu</a>; the button opens your email program with a ready message.</p>
-        <div class="msg" id="f-msg" role="status" hidden></div>
-      </form>
-    </div>
-  </section>
-</main>
-
-<footer><div class="wrap">
-  <a class="brand" href="#top"><img src="../img/mark.png" alt=""><b>IKTINOS</b></a>
-  <span><a href="mailto:info@iktinos.eu">info@iktinos.eu</a> · Images from IKTINOS, projects S12–S14 · olive grove in the video: Paxos, Wikimedia Commons, CC0.</span>
-</div></footer>
-
+.bld{margin-top:96px}.bld .hd2{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:end;margin-bottom:26px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:12px 18px;font-weight:700;font-size:.95rem;color:var(--muted);margin-bottom:-1px}
+.tabs button:hover{color:var(--ink)}.tabs button[aria-selected=true]{color:var(--accent);border-color:var(--accent)}
+.chipsel{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.chipsel button{background:none;border:1px solid var(--line);border-radius:99px;padding:7px 16px;font-size:.88rem;font-weight:600;color:var(--muted)}
+.chipsel button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pnote{margin-top:16px;font-size:.92rem;color:var(--muted);max-width:86ch}.pnote b{color:var(--ink)}
+.viewer{display:grid;grid-template-columns:1fr 190px;gap:14px;margin-top:18px}
+.stage{position:relative;background:#0a0c0b;border:1px solid var(--line);border-radius:6px;overflow:hidden;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;cursor:zoom-in;padding:0;width:100%}
+.stage img{width:100%;height:100%;object-fit:cover}.stage.doc{background:#fff}.stage.doc img{object-fit:contain}
+.stage span{position:absolute;left:0;right:0;bottom:0;padding:26px 18px 12px;background:linear-gradient(transparent,rgba(0,0,0,.72));font-size:.9rem;text-align:left;color:#fff}
+.stage.doc span{background:rgba(15,18,16,.86);padding:9px 18px}
+.rail{display:flex;flex-direction:column;gap:8px;max-height:100%;overflow:auto;aspect-ratio:auto}
+.rail button{padding:0;border:2px solid transparent;border-radius:5px;overflow:hidden;background:#fff;flex:none}
+.rail button[aria-pressed=true]{border-color:var(--accent)}.rail img{width:100%;aspect-ratio:16/10;object-fit:cover}
+dialog{border:0;padding:0;background:#fff;max-width:96vw;max-height:94vh;border-radius:6px}dialog::backdrop{background:rgba(0,0,0,.82)}
+dialog img{max-width:96vw;max-height:94vh;width:auto;height:auto}dialog form{position:absolute;top:8px;right:8px}
+dialog button{background:#111;color:#fff;border:0;border-radius:99px;width:36px;height:36px;font-size:1.1rem}
+.soon{display:inline-block;border:1px solid var(--warn);color:var(--warn);border-radius:99px;padding:4px 12px;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+.sitelist{display:grid;grid-template-columns:1fr 1fr;gap:10px 28px;margin-top:22px}.sitelist li{padding-left:18px;position:relative;font-size:.93rem;color:var(--muted)}
+.sitelist li:before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--accent)}.sitelist b{color:var(--ink);display:block}
+@media(max-width:900px){.bld .hd2,.viewer,.sitelist{grid-template-columns:1fr;gap:18px}.rail{flex-direction:row;overflow-x:auto}.rail button{width:110px}.bld{margin-top:64px}.tabs button{padding:10px 12px;font-size:.88rem}}
+.lang{margin-right:14px;font-size:.85rem;font-weight:700;text-decoration:none;letter-spacing:.08em}</style></head><body>
+<header class="hero"><div class="top"><div class="brand"><img src="../img/mark.png" alt="">IKTINOS</div><span><a class="lang" href="../">ΕΛ</a><a class="cta" href="#access">Request access</a></span></div>
+<img src="../img/po_hero.webp" alt="Three-storey apartment building designed in IKTINOS" width="1600" height="1000" class="">
+<div class="in"><span class="eyebrow">Building design software · beta</span><h1>From the first line to the last material.</h1>
+<p>IKTINOS keeps the whole building in one model: architecture, services, materials and quantities. The buildings on this page were made inside the program.</p>
+<a class="btn" href="#buildings">See the buildings</a></div></header>
+<div class="nums"><div class="num"><b>478</b><span>menu commands</span><small>not counting the 771 door and window options</small></div><div class="num"><b>548</b><span>library objects</span><small>289 3D models</small></div><div class="num"><b>151</b><span>finish materials</span><small>in 16 categories</small></div><div class="num"><b>6</b><span>service networks</span><small>on the same plan</small></div><div class="num"><b>60</b><span>tasks in 11 topics</span><small>53 available today</small></div><div class="num"><b>14</b><span>ready sample buildings</span><small>open inside the program</small></div></div>
+<section class="blk" id="buildings"><div class="wrap"><div class="hd"><span class="eyebrow">Three buildings</span><h2>Open each building, tab by tab.</h2>
+<p>Architecture, services by type, tables and priced quantities. Every image comes from the program; click one to enlarge it.</p></div><article class="bld" data-b><div class="hd2"><div><span class="eyebrow">Two storeys · stone · tiled roof</span><h3>Stone guesthouse</h3>
+<p style="color:var(--muted);margin-top:10px">Two-storey stone guesthouse, 16 × 9 m, in a mountain village: reception with fireplace, breakfast room with kitchen, an accessible room and four guest rooms upstairs, five bathrooms, hipped tiled roof, timber pergola.</p></div>
+<div class="bf"><div><b>245,64 m²</b><span>net area</span></div><div><b>18</b><span>rooms</span></div><div><b>63</b><span>walls</span></div><div><b>44</b><span>doors and windows</span></div><div><b>21</b><span>circuits</span></div><div><b>246,8 m</b><span>heating pipes</span></div></div></div>
+<div class="tabs" role="tablist" aria-label="Stone guesthouse"></div><div class="panel"></div></article><article class="bld" data-b><div class="hd2"><div><span class="eyebrow">Three flats · balconies · photovoltaics</span><h3>Three-storey apartment building</h3>
+<p style="color:var(--muted);margin-top:10px">A small Greek town apartment building: three two-bedroom flats, one per storey, around a staircase core, on a regular reinforced-concrete frame proposed and checked by the program, with one distribution board per storey.</p></div>
+<div class="bf"><div><b>329,22 m²</b><span>net area</span></div><div><b>21</b><span>rooms</span></div><div><b>51</b><span>doors and windows</span></div><div><b>113</b><span>electrical points</span></div><div><b>18</b><span>heating circuits</span></div><div><b>100,4 m</b><span>water pipes</span></div></div></div>
+<div class="tabs" role="tablist" aria-label="Three-storey apartment building"></div><div class="panel"></div></article><article class="bld" data-b><div class="hd2"><div><span class="eyebrow">Single storey · drywall · fan coils</span><h3>Medical practice</h3>
+<p style="color:var(--muted);margin-top:10px">Single-storey 18 × 11 m medical practice with four consulting rooms, drywall partitions and ceilings, fan coils on a heat pump and a flat roof with photovoltaics.</p></div>
+<div class="bf"><div><b>180,24 m²</b><span>net area</span></div><div><b>11</b><span>rooms</span></div><div><b>94</b><span>service points</span></div><div><b>15</b><span>circuits</span></div><div><b>8</b><span>fan coil</span></div><div><b>11</b><span>drywall ceilings</span></div></div></div>
+<div class="tabs" role="tablist" aria-label="Medical practice"></div><div class="panel"></div></article></div></section>
+<section class="blk" id="themes"><div class="wrap"><div class="hd"><span class="eyebrow">60 tasks · 11 topics</span><h2>What it does today, topic by topic.</h2>
+<p>Open a topic to see its tasks and which ones already work.</p></div><div class="tgrid"><details open><summary><img src="../img/xe_wallprops.webp" alt="Wall properties beside the plan" width="1600" height="1000" loading=lazy class="">
+<div><i>8 tasks</i><b>Walls, storey, roof</b><span>A house from scratch, in the order it is built</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>New wall build-up</b><p>Stone exposed outside, plaster inside only; with or without plaster or insulation — the wall thickness follows.</p></div><em>available</em></li><li class="s-available"><div><b>One type outside, one inside</b><p>Chosen before drawing; the outline by clicking corners, inner walls in 13 cm brick without changing again.</p></div><em>available</em></li><li class="s-available"><div><b>Doors and windows</b><p>Entrance, inner doors, windows by clicking on the wall; frame material and glazing in sub-menus.</p></div><em>available</em></li><li class="s-available"><div><b>Assistant ▸ Complete with a slab</b><p>Slab, floors, ceilings and flat roof in one command and one undo. You choose, the Assistant helps; an AI connection is optional.</p></div><em>available</em></li><li class="s-available"><div><b>The storey rises by itself</b><p>Outer walls go up; two rooms, a balcony, a timber pergola. The roof moves to the top of the new storey.</p></div><em>available</em></li><li class="s-available"><div><b>Stair with a “ghost”</b><p>The stair follows the cursor before it is placed: type, risers and height show before the click.</p></div><em>available</em></li><li class="s-available"><div><b>Tiled roof and 3D</b><p>A second Complete with a tiled roof; timber and roof insulation from Properties.</p></div><em>available</em></li><li class="s-available"><div><b>Domes and geodesic frame</b><p>A dome by clicking its centre or on top of other domes; V1–V8 frame from the dome's Properties, glass shell.</p></div><em>available</em></li></ul></details><details><summary><img src="../img/structure/plan.webp" alt="Storey framing plan from the model (temporary image)" width="1600" height="1000" loading=lazy class="">
+<div><i>8 tasks</i><b>Structure</b><span>What it does by itself, what the engineer changes</span></div></summary>
+<p class="note">The structural core runs a 3D frame analysis and reinforced-concrete design, but it is still under review and the program itself calls the result “indicative”. It does not replace the engineer's study; the images of this section will change.</p><ul class="tasks"><li class="s-check"><div><b>Compute the frame</b><p>Columns, beams and footings from the walls, in one command.</p></div><em>under review</em></li><li class="s-check"><div><b>Member check</b><p>N, V, M per combination; utilisation bars for bending, shear, deflection, slenderness.</p></div><em>under review</em></li><li class="s-check"><div><b>Bars and stirrups</b><p>Bars per side, spacing in the critical zone; perimeter, double, “H”, diamond — the legs count in shear.</p></div><em>under review</em></li><li class="s-check"><div><b>Change section and bars</b><p>The engineer changes sizes and bars; the check reruns at once, “Apply” in one undo.</p></div><em>under review</em></li><li class="s-check"><div><b>Joints and formwork</b><p>Capacity design of joints ΣMRc ≥ 1.30·ΣMRb, also at the top; formwork sheet as PDF.</p></div><em>under review</em></li><li class="s-inprogress"><div><b>Extra bars, computed</b><p>Column: added bars; beam: top at supports, bottom in the span, with length.</p></div><em>in progress</em></li><li class="s-next"><div><b>Joints and load analysis in the same window</b><p>As sub-menus of “Member check”.</p></div><em>next</em></li><li class="s-next"><div><b>Skewed axis</b><p>Column rotated by θ, local u / v axes, beams at an angle; the analysis already reads the rotation.</p></div><em>next</em></li></ul></details><details><summary><img src="../img/xe_plumb.webp" alt="Water supply, upper floor, guesthouse" width="1600" height="1000" loading=lazy class="">
+<div><i>6 tasks</i><b>Plumbing</b><span>Water supply and drainage on the plan</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>Fixtures</b><p>WC, basin, shower, bath, sink, washers, electric or solar water heater.</p></div><em>available</em></li><li class="s-available"><div><b>Supply in one network</b><p>Cold and hot routed together, per storey, from the fixture positions.</p></div><em>available</em></li><li class="s-available"><div><b>Drainage with fall</b><p>Branches Ø40 / 50 / 100 at 2 % towards the stack; stack Ø100 up to 4 l/s, else Ø125; floor drain, manhole.</p></div><em>available</em></li><li class="s-available"><div><b>Clashes and sleeves</b><p>Click a row = the plan zooms to it with a red mark.</p></div><em>available</em></li><li class="s-next"><div><b>Suggested fix per clash</b><p>For each kind of clash, a proposed fix.</p></div><em>next</em></li><li class="s-next"><div><b>Explanation per connection</b><p>Diameter, fall and reason for each connection.</p></div><em>next</em></li></ul></details><details><summary><img src="../img/ia_single_line.webp" alt="Single-line diagram of the board" width="1600" height="1000" loading=lazy class="">
+<div><i>6 tasks</i><b>Electrical</b><span>Points, circuits, panels, supplies</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>Points and circuits</b><p>Sockets, switches, dimmers, blind switch; circuit renumbering.</p></div><em>available</em></li><li class="s-available"><div><b>Panels per storey</b><p>Main panel, storey sub-panels automatically, conduit map.</p></div><em>available</em></li><li class="s-available"><div><b>Equipment supplies</b><p>Boiler, heat pump, pool plant room.</p></div><em>available</em></li><li class="s-available"><div><b>Low voltage</b><p>RJ45, TV / SAT, ceiling Wi-Fi, rack.</p></div><em>available</em></li><li class="s-available"><div><b>KNX control system</b><p>The client's choice, conventional On/Off by default; with KNX switches become bus push buttons, DALI-2 luminaires on a gateway.</p></div><em>available</em></li><li class="s-available"><div><b>Analysis and cost</b><p>Electrical drawing and cost.</p></div><em>available</em></li></ul></details><details><summary><img src="../img/ia_night.webp" alt="The practice with the lights on" width="1600" height="1000" loading=lazy class="">
+<div><i>4 tasks</i><b>Lighting</b><span>Intensity and direction, set in the building</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>Lighting</b><p>Ceiling, recessed, spot, wall light, wall washer, hidden LED strip.</p></div><em>available</em></li><li class="s-available"><div><b>Intensity and colour</b><p>Luminous flux (lm), temperature (K), beam, dimming.</p></div><em>available</em></li><li class="s-available"><div><b>Spot aim</b><p>Tilt and bearing from the lighting window, not the fitting; a list of aims to copy.</p></div><em>available</em></li><li class="s-available"><div><b>Light per room</b><p>Set the project's lights per room, in 3D.</p></div><em>available</em></li></ul></details><details><summary><img src="../img/ia_heating.webp" alt="Fan coils and heat pump" width="1600" height="1000" loading=lazy class="">
+<div><i>9 tasks</i><b>Heating</b><span>Underfloor, radiators or fan coils</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>Choose the system</b><p>Underfloor, radiators or fan coils; source: boiler or heat pump.</p></div><em>available</em></li><li class="s-available"><div><b>In every room, automatically</b><p>Radiators or fan coils in each room; fan coils in Cooling too.</p></div><em>available</em></li><li class="s-available"><div><b>Underfloor</b><p>Loop spacing, manifolds, loops per room; lengths from the geometry.</p></div><em>available</em></li><li class="s-available"><div><b>Distribution</b><p>Two-pipe with branches or manifolds per storey.</p></div><em>available</em></li><li class="s-available"><div><b>Temperatures and indicative output</b><p>Design temperatures per project, indicative output.</p></div><em>available</em></li><li class="s-available"><div><b>Fireplace — parts</b><p>Air or water; data from the maker's sheet, the parts and what is missing; required output from insulation and volume, with a warning if it falls short.</p></div><em>available</em></li><li class="s-available"><div><b>Chimney</b><p>Route per storey up to 1.00 m above the roof, slab penetrations, cladding per segment; plan and 3D, check against columns / beams, take-off and bill of materials.</p></div><em>available</em></li><li class="s-available"><div><b>Plant room</b><p>Flow and head from the network (manifolds, critical circuit) and a circulator check.</p></div><em>available</em></li><li class="s-available"><div><b>Sun and wind</b><p>Sun hours and shading per window, local wind, balconies.</p></div><em>available</em></li></ul></details><details><summary><img src="../img/pg_studio3d.webp" alt="Kitchen with a peninsula in the Studio" width="1600" height="1000" loading=lazy class="">
+<div><i>5 tasks</i><b>Kitchen Studio</b><span>Choices change, Properties alongside</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>Separate 3D Studio</b><p>Pick a room on the plan; the project does not change until “Apply”.</p></div><em>available</em></li><li class="s-available"><div><b>Choices with pictures</b><p>Fronts, colours, worktop, hardware, splashback tile.</p></div><em>available</em></li><li class="s-available"><div><b>Island and windows</b><p>The kitchen follows the room's windows; island with stools; applied in one undo.</p></div><em>available</em></li><li class="s-available"><div><b>Bathroom Studio</b><p>The same flow for the bathroom.</p></div><em>available</em></li><li class="s-next"><div><b>The kitchen as a group</b><p>After “Apply” it moves as one; “Explode” to work on each piece — furniture too.</p></div><em>next</em></li></ul></details><details><summary><img src="../img/pg_materials.webp" alt="Material library" width="1600" height="1000" loading=lazy class="">
+<div><i>5 tasks</i><b>Materials</b><span>Material from a photo, joints, laying pattern</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>Material library</b><p>A small window beside the 3D: categories, search, whole wall or one face.</p></div><em>available</em></li><li class="s-available"><div><b>Material from a photo</b><p>Stone, wood, tile from a JPG / PNG at real width and height; travels inside the project.</p></div><em>available</em></li><li class="s-available"><div><b>Joints</b><p>Joint width in mm and joint colour, tile size.</p></div><em>available</em></li><li class="s-available"><div><b>Laying pattern</b><p>Grid, half bond (brick), third bond (boards); 0° / 90°; rubble, ashlar, polygonal, flagstone.</p></div><em>available</em></li><li class="s-available"><div><b>Wood</b><p>Boards with grain or continuous grain (melamine).</p></div><em>available</em></li></ul></details><details><summary><img src="../img/xe_doll0.webp" alt="The ground floor as it will be built" width="1600" height="1000" loading=lazy class="">
+<div><i>4 tasks</i><b>Contractor and renovation</b><span>Plan and 3D together, insulation, existing and new</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>2D + 3D together</b><p>One button next to 2D / 3D: a change on the plan shows at once on the building.</p></div><em>available</em></li><li class="s-available"><div><b>Insulation per surface</b><p>Thermal insulation and waterproofing per category, thickness, m² from the drawing.</p></div><em>available</em></li><li class="s-available"><div><b>Renovation: existing · demolition · new</b><p>Each element has a phase; existing ones are not picked for moving.</p></div><em>available</em></li><li class="s-inprogress"><div><b>Screed in Insulation</b><p>A read-only row; quantities stay in Materials &amp; works.</p></div><em>in progress</em></li></ul></details><details><summary><img src="../img/pg_takeoff.webp" alt="Work take-off" width="1600" height="1000" loading=lazy class="">
+<div><i>3 tasks</i><b>Materials per work item</b><span>Works, materials, amounts and total from the same drawing</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>Work take-off</b><p>Per room, from the drawing.</p></div><em>available</em></li><li class="s-available"><div><b>Materials per trade</b><p>For ordering and quoting; priced materials list to Excel.</p></div><em>available</em></li><li class="s-available"><div><b>Prices and quote</b><p>Unit price set by the user, total, PDF with plans and quote.</p></div><em>available</em></li></ul></details><details><summary><img src="../img/pg_window.webp" alt="The whole program window" width="1600" height="1000" loading=lazy class="">
+<div><i>2 tasks</i><b>What IKTINOS is</b><span>One model for the whole building — in beta</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>IFC exchange</b><p>IFC export for engineers (BIM); IFC import with walls, openings, storeys.</p></div><em>available</em></li><li class="s-available"><div><b>Engineer's DXF and PDF</b><p>DXF plans per storey; an engineer's drawing (PDF / DXF) as underlay, walls from the underlay, survey DXF.</p></div><em>available</em></li></ul></details></div></div></section>
+<section class="blk" id="library"><div class="wrap"><div class="lib"><div><span class="eyebrow">Library</span><h2 style="font-family:var(--serif);font-weight:400;font-size:2.6rem;line-height:1.1;margin:10px 0">548 objects and 151 materials.</h2>
+<p style="color:var(--muted)">The kitchen is set up in the Studio and enters the project only when you press “Apply”.</p><ul class="chips"><li>Kitchen<b>67</b></li><li>Furniture<b>140</b></li><li>Bathroom<b>28</b></li><li>Outdoor<b>47</b></li><li>Lighting<b>39</b></li><li>Electrical<b>22</b></li><li>Plumbing<b>10</b></li><li>Ventilation<b>3</b></li><li>Doors and windows<b>41</b></li><li>Materials<b>151</b></li></ul></div><figure class=""><img src="../img/pg_studio3d.webp" alt="Kitchen Studio: a peninsula in 3D" width="1600" height="1000" loading=lazy class=""><figcaption>Kitchen Studio: a peninsula in 3D</figcaption></figure></div></div></section>
+<section id="rules" class="rules"><div class="wrap">
+<h2>Every calculation rule states where it comes from</h2>
+<p>The program's register holds 245 rules. Each one shows whether it is verified in the text of the regulation, a design default, or waiting for an engineer's review.</p>
+<ul class="grades"><li><b>74</b><span>for engineer's review</span></li><li><b>62</b><span>being documented</span></li><li><b>53</b><span>design default</span></li><li><b>47</b><span>verified in the regulation text</span></li><li><b>9</b><span>manufacturer's sheet</span></li></ul>
+<p class="fine">File exchange: export IFC4 · DXF per storey · PDF · sheets A4–A0 · Excel · CSV · STL · 3D image. Import PDF / DXF as underlay · PDF drawing set · IFC · Survey DXF · glTF / GLB / OBJ.</p>
+</div></section><section id="site" class="siteapp"><div class="wrap">
+<div><span class="soon">In development</span><h2>IKTINOS SITE: the project on site</h2>
+<p>An app for phone and tablet. The building arrives from the office read-only and the site sends back notes; the drawing is never changed from the phone.</p>
+<ul class="sitelist">
+<li><b>Plan and 3D in your hand</b>Pan and zoom with your fingers, storey by storey.</li>
+<li><b>Pin on a point</b>Text, voice, photo or thermal image tied to the same point of the drawing.</li>
+<li><b>Timeline</b>Every note in order, with drawing coordinates.</li>
+<li><b>Offline</b>Works offline and syncs with the office when a connection is found.</li>
+</ul></div>
+<div class="phones"><img src="../img/site_1.webp" alt="IKTINOS SITE, screen 1" loading="lazy"><img src="../img/site_2.webp" alt="IKTINOS SITE, screen 2" loading="lazy"><img src="../img/site_3.webp" alt="IKTINOS SITE, screen 3" loading="lazy"></div>
+</div></section><section id="access" class="access"><div class="wrap">
+<h2>Request access to the beta version</h2>
+<p>IKTINOS is in beta for Windows. Tell us who you are and what you design; we reply with installation instructions.</p>
+<a class="btn" href="mailto:info@iktinos.eu?subject=IKTINOS%20beta">Send a message</a>
+<p class="mail">or write to <strong>info@iktinos.eu</strong></p></div></section>
+<footer>IKTINOS · Agios Nikolaos, Elounda, Greece · info@iktinos.eu · Beta version: calculations are checked by the project engineer.</footer>
+<dialog id="zoom"><form method="dialog"><button aria-label="Close">✕</button></form><img alt=""></dialog>
 <script>
-(function(){
-  // Opening film at half speed, played once and held on its last frame, the IKTINOS start page (owner 22/11: «στο μισό»; «μετά που εμφανίζει την αρχική ξαναπαίζει»).
-  var ov=document.getElementById("opener-video");
-  if(ov){var slow=function(){ov.defaultPlaybackRate=0.5;ov.playbackRate=0.5;};slow();ov.addEventListener("loadedmetadata",slow);ov.addEventListener("play",slow);}
-  var P={
-    villa:{views:[["3D","../img/villa.webp","Bioclimatic villa · 3D"],["Plan","../img/villa_plan.webp","Ground floor plan"],["MEP","../img/villa_mep.webp","MEP in 3D"]],
-      insp:[["14 × 10 m","Dimensions"],["2 + roof terrace","Storeys"],["stone / render","Facades"],["8 + 1","PV panels + solar water heater"],["U stair, 19 risers","Circulation"],["1.33","min. ΣMRc/ΣMRb","ok"]]},
-    dome:{views:[["3D","../img/dome.webp","Centre with dome · 3D"],["Dome","../img/geodesic.webp","Geodesic frame V4"]],
-      insp:[["Ø12 × 6.20 m","Dome"],["V4 · 12 cm","Frame"],["16 × 9 m","Wing"],["12","PV panels"],["stone / concrete","Facades"],["1.30","min. ΣMRc/ΣMRb","ok"]]},
-    off:{views:[["3D","../img/offices.webp","Offices · 3D"],["Structure","../img/frame.webp","Structural frame"],["Formwork","../img/formwork.webp","Ground floor formwork"]],
-      insp:[["18 × 12 m","Dimensions"],["2","Storeys"],["18","Workstations"],["2 pergolas","Movable louvres"],["EN 1998-1","Seismic"],["1.31","min. ΣMRc/ΣMRb","ok"]]}
-  };
-  var img=document.getElementById("vp-img"),cap=document.getElementById("vp-cap"),views=document.getElementById("views"),insp=document.getElementById("insp");
-  function view(p,i){var v=P[p].views[i];img.src=v[1];img.alt=v[2];cap.textContent=v[2];
-    Array.prototype.forEach.call(views.children,function(b,j){b.setAttribute("aria-pressed",String(i===j))});}
-  function project(p){
-    document.querySelectorAll(".tabs button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.p===p))});
-    views.innerHTML="";P[p].views.forEach(function(v,i){var b=document.createElement("button");b.type="button";b.id="v-"+p+"-"+i;b.textContent=v[0];b.addEventListener("click",function(){view(p,i)});views.appendChild(b);});
-    insp.innerHTML="";P[p].insp.forEach(function(r){var d=document.createElement("div");d.innerHTML='<span class="v'+(r[2]?" ok":"")+'"></span><span class="k"></span>';d.firstChild.textContent=r[0];d.lastChild.textContent=r[1];insp.appendChild(d);});
-    view(p,0);
-  }
-  document.querySelectorAll(".tabs button").forEach(function(b){b.addEventListener("click",function(){project(b.dataset.p)})});
-  project("villa");
-  var T={"subj": "IKTINOS trial access request", "L": ["Name", "Email", "Profession"], "need": "Please enter your name and a valid email.", "sent": "Your email program opened with a ready message; press “Send” there. If it did not open, write to <a href=\"mailto:info@iktinos.eu\">info@iktinos.eu</a>."};
-  document.getElementById("beta-form").addEventListener("submit",function(e){e.preventDefault();
-    var n=document.getElementById("f-name").value.trim(),m=document.getElementById("f-mail").value.trim(),r=document.getElementById("f-role").value,o=document.getElementById("f-msg");
-    o.hidden=false;if(!n||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){o.textContent=T.need;return;}
-    var body=T.L[0]+": "+n+"\n"+T.L[1]+": "+m+"\n"+T.L[2]+": "+r+"\n";
-    location.href="mailto:info@iktinos.eu?subject="+encodeURIComponent(T.subj)+"&body="+encodeURIComponent(body);
-    o.innerHTML=T.sent;});
-})();
-</script>
-<script>
-(function(){
-// Θέματα (25/11): γραμμή πίνακα = εργασία· κλικ = άλμα στο βίντεο ή αλλαγή εικόνας· οι καρτέλες στο πλάι δείχνουν πού είσαι.
-document.querySelectorAll("section.theme").forEach(function(sec){
- var v=sec.querySelector("video"),img=sec.querySelector("img[data-swap]"),rows=[].slice.call(sec.querySelectorAll(".ttab tbody tr"));
- function on(tr){rows.forEach(function(x){x.classList.toggle("on",x===tr)});}
- rows.forEach(function(tr){var b=tr.querySelector("button");if(!b)return;b.addEventListener("click",function(){on(tr);
-  if(v&&tr.dataset.t!==undefined){v.currentTime=+tr.dataset.t;v.play();var r=v.getBoundingClientRect();if(r.top<60||r.bottom>innerHeight)v.scrollIntoView({behavior:"smooth",block:"center"});}
-  if(img&&tr.dataset.img){img.src=tr.dataset.img;}});});
- if(v)v.addEventListener("timeupdate",function(){var cur=null;rows.forEach(function(tr){var t=tr.dataset.t;if(t!==undefined&&v.currentTime>=+t-0.2)cur=tr;});if(cur&&!cur.classList.contains("on"))on(cur);});
-});
-var cards={};document.querySelectorAll(".side a").forEach(function(a){cards[a.dataset.for]=a;});
-if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){var id=en.target.id;
- Object.keys(cards).forEach(function(k){cards[k].setAttribute("aria-current",String(k===id));});
- var a=cards[id];if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth){a.parentNode.scrollLeft=a.offsetLeft-16;}}});},{rootMargin:"-35% 0px -60% 0px"});
- document.querySelectorAll("section.theme").forEach(function(s){io.observe(s);});}
-})();
-</script>
-</body>
-</html>
+const B=[{"tabs": [{"l": "Architecture", "g": [{"l": "", "n": "", "items": [{"i": "xe_hero", "c": "The south side with the pergola", "k": ""}, {"i": "xe_hero2", "c": "From the street", "k": ""}, {"i": "xe_doll0", "c": "The ground floor, open", "k": ""}, {"i": "xe_doll1", "c": "The upper floor, open", "k": ""}, {"i": "xe_plan", "c": "Ground-floor plan", "k": ""}, {"i": "xe_plan1", "c": "Upper-floor plan", "k": ""}, {"i": "xe_wallprops", "c": "Wall properties beside the plan", "k": ""}]}]}, {"l": "Services by type", "g": [{"l": "Electrical", "n": "84 points · 21 circuits · 576.1 m of cable", "items": [{"i": "xe_electrical_3d", "c": "Electrical in 3D, without walls", "k": ""}, {"i": "xe_electrical_isogeio", "c": "Electrical: plan, ground floor", "k": ""}, {"i": "xe_electrical_orofos", "c": "Electrical: plan, upper floor", "k": ""}, {"i": "xe_b_front", "c": "Board front view", "k": "doc"}, {"i": "xe_b_line", "c": "Single-line diagram: board and sub-boards", "k": "doc"}, {"i": "xe_b_circ", "c": "Circuits: breaker, cross-section, length", "k": "doc"}]}, {"l": "Water supply", "n": "Cold 58,4 m · hot 47,0 m", "items": [{"i": "xe_plumbing_3d", "c": "Water supply in 3D, without walls", "k": ""}, {"i": "xe_plumbing_isogeio", "c": "Water supply: plan, ground floor", "k": ""}, {"i": "xe_plumbing_orofos", "c": "Water supply: plan, upper floor", "k": ""}, {"i": "xe_b_plumb0", "c": "Network: diameter, length and from → to for every segment", "k": "doc"}, {"i": "xe_b_plumb1", "c": "Quantities per material", "k": "doc"}]}, {"l": "Drainage", "n": "", "items": [{"i": "xe_drainage_3d", "c": "Drainage in 3D, without walls", "k": ""}, {"i": "xe_drainage_isogeio", "c": "Drainage: plan, ground floor", "k": ""}, {"i": "xe_drainage_orofos", "c": "Drainage: plan, upper floor", "k": ""}]}, {"l": "Heating", "n": "16 radiators · 246.8 m of pipe", "items": [{"i": "xe_heating_3d", "c": "Heating in 3D, without walls", "k": ""}, {"i": "xe_heating_isogeio", "c": "Heating: plan, ground floor", "k": ""}, {"i": "xe_heating_orofos", "c": "Heating: plan, upper floor", "k": ""}, {"i": "xe_b_hyd", "c": "Hydraulic calculation: length, flow, velocity and Δp per circuit", "k": "doc"}]}, {"l": "Ventilation", "n": "", "items": [{"i": "xe_ventilation_3d", "c": "Ventilation in 3D, without walls", "k": ""}, {"i": "xe_ventilation_isogeio", "c": "Ventilation: plan, ground floor", "k": ""}, {"i": "xe_ventilation_orofos", "c": "Ventilation: plan, upper floor", "k": ""}]}]}, {"l": "Plant room", "g": [{"l": "", "n": "The “Plant room” window states what the heating network demands and checks whether the equipment covers it. The source power, circulator and vessel in the image carry example values: the program does not choose a product; the mechanical engineer enters the data from the manufacturer's sheet.", "items": [{"i": "xe_plant1", "c": "Circulator: flow and head, step by step", "k": "doc"}, {"i": "xe_plant0", "c": "Heat source: heat losses", "k": "doc"}, {"i": "xe_plant2", "c": "Expansion vessel: volume", "k": "doc"}, {"i": "xe_b_hyd", "c": "Heating hydraulic calculation per circuit", "k": "doc"}]}]}, {"l": "Quantities and prices", "g": [{"l": "", "n": "Quantities come from the model. The prices in the image are example prices: the program has no price list of its own; the professional enters theirs and the total, margin and VAT are calculated.", "items": [{"i": "xe_priced_total", "c": "Totals per section, margin, VAT", "k": "doc"}, {"i": "xe_priced", "c": "Work items with quantity, unit price and total", "k": "doc"}]}]}]}, {"tabs": [{"l": "Architecture", "g": [{"l": "", "n": "", "items": [{"i": "po_hero", "c": "The front with the balconies", "k": ""}, {"i": "po_hero2", "c": "The corner of the building", "k": ""}, {"i": "po_north", "c": "The entrance from the street", "k": ""}, {"i": "po_doll", "c": "One flat seen open from above", "k": ""}, {"i": "po_plan", "c": "First-floor plan", "k": ""}]}]}, {"l": "Services by type", "g": [{"l": "Electrical", "n": "113 points on three storeys", "items": [{"i": "po_electrical_3d", "c": "Electrical in 3D, without walls", "k": ""}, {"i": "po_electrical_Floor_1", "c": "Electrical: plan, first floor", "k": ""}, {"i": "po_electrical_Ground", "c": "Electrical: plan, ground floor", "k": ""}, {"i": "po_b_front", "c": "Board front view", "k": "doc"}, {"i": "po_b_line", "c": "Single-line diagram: board and sub-boards", "k": "doc"}, {"i": "po_b_circ", "c": "Circuits: breaker, cross-section, length", "k": "doc"}]}, {"l": "Water supply", "n": "Cold 59,5 m · hot 40,9 m", "items": [{"i": "po_plumbing_3d", "c": "Water supply in 3D, without walls", "k": ""}, {"i": "po_plumbing_Floor_1", "c": "Water supply: plan, first floor", "k": ""}, {"i": "po_plumbing_Ground", "c": "Water supply: plan, ground floor", "k": ""}, {"i": "po_b_plumb0", "c": "Network: diameter, length and from → to for every segment", "k": "doc"}, {"i": "po_b_plumb1", "c": "Quantities per material", "k": "doc"}]}, {"l": "Drainage", "n": "", "items": [{"i": "po_drainage_3d", "c": "Drainage in 3D, without walls", "k": ""}, {"i": "po_drainage_Floor_1", "c": "Drainage: plan, first floor", "k": ""}, {"i": "po_drainage_Ground", "c": "Drainage: plan, ground floor", "k": ""}]}, {"l": "Heating", "n": "18 radiators · 18 circuits", "items": [{"i": "po_heating_3d", "c": "Heating in 3D, without walls", "k": ""}, {"i": "po_heating_Floor_1", "c": "Heating: plan, first floor", "k": ""}, {"i": "po_heating_Ground", "c": "Heating: plan, ground floor", "k": ""}, {"i": "po_b_hyd", "c": "Hydraulic calculation: length, flow, velocity and Δp per circuit", "k": "doc"}]}, {"l": "Ventilation", "n": "", "items": [{"i": "po_ventilation_3d", "c": "Ventilation in 3D, without walls", "k": ""}]}]}, {"l": "Structure: tables", "g": [{"l": "", "n": "The tables are the program's output for this building (“preliminary design”). The structural core is still under review; it does not replace the engineer's study and the images will be renewed.", "items": [{"i": "structure/report", "c": "Seismic action and modes", "k": "doc"}, {"i": "structure/beams", "c": "Beams: moments, reinforcement, utilisation", "k": "doc"}, {"i": "structure/columns", "c": "Columns: axial force, reinforcement, utilisation", "k": "doc"}, {"i": "structure/foundation", "c": "Foundation beams", "k": "doc"}, {"i": "structure/plan", "c": "First-floor framing plan", "k": ""}]}]}, {"l": "Plant room", "g": [{"l": "", "n": "The “Plant room” window states what the heating network demands and checks whether the equipment covers it. The source power, circulator and vessel in the image carry example values: the program does not choose a product; the mechanical engineer enters the data from the manufacturer's sheet.", "items": [{"i": "po_plant1", "c": "Circulator: flow and head, step by step", "k": "doc"}, {"i": "po_plant0", "c": "Heat source: heat losses", "k": "doc"}, {"i": "po_plant2", "c": "Expansion vessel: volume", "k": "doc"}, {"i": "po_b_hyd", "c": "Heating hydraulic calculation per circuit", "k": "doc"}]}]}, {"l": "Quantities and prices", "g": [{"l": "", "n": "Quantities come from the model. The prices in the image are example prices: the program has no price list of its own; the professional enters theirs and the total, margin and VAT are calculated.", "items": [{"i": "po_priced_total", "c": "Totals per section, margin, VAT", "k": "doc"}, {"i": "po_priced", "c": "Work items with quantity, unit price and total", "k": "doc"}]}]}]}, {"tabs": [{"l": "Architecture", "g": [{"l": "", "n": "", "items": [{"i": "ia_hero", "c": "The entrance", "k": ""}, {"i": "ia_hero2", "c": "The rear side", "k": ""}, {"i": "ia_doll", "c": "All rooms from above", "k": ""}, {"i": "ia_night", "c": "The lighting at night", "k": ""}, {"i": "ia_night_ext", "c": "The same scene from outside", "k": ""}, {"i": "ia_plan", "c": "Plan", "k": ""}]}]}, {"l": "Services by type", "g": [{"l": "Electrical", "n": "15 circuits · 1 board", "items": [{"i": "ia_electrical_3d", "c": "Electrical in 3D, without walls", "k": ""}, {"i": "ia_electrical_ground", "c": "Electrical: plan, ground floor", "k": ""}, {"i": "ia_b_front", "c": "Board front view", "k": "doc"}, {"i": "ia_b_line", "c": "Single-line diagram: board and sub-boards", "k": "doc"}, {"i": "ia_b_circ", "c": "Circuits: breaker, cross-section, length", "k": "doc"}]}, {"l": "Water supply", "n": "", "items": [{"i": "ia_plumbing_3d", "c": "Water supply in 3D, without walls", "k": ""}, {"i": "ia_plumbing_ground", "c": "Water supply: plan, ground floor", "k": ""}, {"i": "ia_b_plumb0", "c": "Network: diameter, length and from → to for every segment", "k": "doc"}, {"i": "ia_b_plumb1", "c": "Quantities per material", "k": "doc"}]}, {"l": "Drainage", "n": "", "items": [{"i": "ia_drainage_3d", "c": "Drainage in 3D, without walls", "k": ""}, {"i": "ia_drainage_ground", "c": "Drainage: plan, ground floor", "k": ""}]}, {"l": "Heating", "n": "8 fan coils on a heat pump", "items": [{"i": "ia_heating_3d", "c": "Heating in 3D, without walls", "k": ""}, {"i": "ia_heating_ground", "c": "Heating: plan, ground floor", "k": ""}, {"i": "ia_b_hyd", "c": "Hydraulic calculation: length, flow, velocity and Δp per circuit", "k": "doc"}]}, {"l": "Ventilation", "n": "", "items": [{"i": "ia_ventilation_3d", "c": "Ventilation in 3D, without walls", "k": ""}, {"i": "ia_ventilation_ground", "c": "Ventilation: plan, ground floor", "k": ""}]}]}, {"l": "Quantities and prices", "g": [{"l": "", "n": "Quantities come from the model. The prices in the image are example prices: the program has no price list of its own; the professional enters theirs and the total, margin and VAT are calculated.", "items": [{"i": "ia_priced_total", "c": "Totals per section, margin, VAT", "k": "doc"}, {"i": "ia_priced", "c": "Work items with quantity, unit price and total", "k": "doc"}, {"i": "ia_takeoff", "c": "Quantities per room", "k": "doc"}]}]}]}];const dlg=document.getElementById('zoom');
+document.querySelectorAll('[data-b]').forEach((root,bi)=>{const d=B[bi];let ti=0,gi=0,ii=0;
+ const tabs=root.querySelector('.tabs'),panel=root.querySelector('.panel');
+ function draw(){const t=d.tabs[ti],g=t.g[gi],it=g.items[ii];
+  [...tabs.children].forEach((b,k)=>b.setAttribute('aria-selected',k===ti));
+  panel.innerHTML=(t.g.length>1?`<div class="chipsel">`+t.g.map((x,k)=>`<button type="button" data-g="${k}" aria-pressed="${k===gi}">${x.l}</button>`).join('')+`</div>`:'')+
+   (g.n?`<p class="pnote">${t.g.length>1?`<b>${g.l}.</b> `:''}${g.n}</p>`:'')+
+   `<div class="viewer"><button type="button" class="stage ${it.k}" aria-label="Enlarge: ${it.c}"><img src="../img/${it.i}.webp" alt="${it.c}"><span>${it.c}</span></button>`+
+   `<div class="rail">`+g.items.map((x,k)=>`<button type="button" data-i="${k}" aria-pressed="${k===ii}" title="${x.c}"><img src="../img/${x.i}.webp" alt="${x.c}" loading="lazy"></button>`).join('')+`</div></div>`;}
+ d.tabs.forEach((t,k)=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=t.l;b.onclick=()=>{ti=k;gi=0;ii=0;draw()};tabs.appendChild(b)});
+ panel.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;
+  if(b.dataset.g!==undefined){gi=+b.dataset.g;ii=0;draw()}else if(b.dataset.i!==undefined){ii=+b.dataset.i;draw()}
+  else if(b.classList.contains('stage')){dlg.querySelector('img').src=b.querySelector('img').src;dlg.showModal()}});
+ draw();});
+dlg.addEventListener('click',ev=>{if(ev.target===dlg)dlg.close()});
+</script></body></html>

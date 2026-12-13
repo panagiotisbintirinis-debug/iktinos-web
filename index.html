@@ -1,328 +1,180 @@
 <!doctype html>
-<html lang="el">
-<head>
-<meta charset="utf-8">
+<html lang="el"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>IKTINOS · Λογισμικό μελετών κτιρίων: αρχιτεκτονικά, στατικά, Η/Μ</title>
-<meta name="description" content="Το IKTINOS κρατά ένα μοντέλο για όλο το κτίριο: κάτοψη, 3D, φέρων οργανισμός κατά EN 1998-1, Η/Μ, ενέργεια και εργοτάξιο. Έκδοση ανάπτυξης.">
+<title>IKTINOS · Λογισμικό μελετών κτιρίων: αρχιτεκτονικά, Η/Μ, επιμέτρηση</title>
+<meta name="description" content="Το IKTINOS κρατά όλο το κτίριο σε ένα μοντέλο: αρχιτεκτονικά, δίκτυα Η/Μ, υλικά και επιμέτρηση. Δείτε τρία κτίρια χτισμένα στο πρόγραμμα. Έκδοση beta.">
 <link rel="canonical" href="https://iktinos.eu/">
 <link rel="alternate" hreflang="el" href="https://iktinos.eu/">
 <link rel="alternate" hreflang="en" href="https://iktinos.eu/en/">
 <link rel="alternate" hreflang="x-default" href="https://iktinos.eu/en/">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://iktinos.eu/">
-<meta property="og:title" content="IKTINOS · Αρχιτεκτονικά, στατικά, Η/Μ σε ένα μοντέλο">
-<meta property="og:description" content="Από την κάτοψη στον ξυλότυπο, στα δίκτυα και στο εργοτάξιο. Ένα μοντέλο για όλο το κτίριο.">
-<meta property="og:image" content="https://iktinos.eu/img/intro_poster.jpg">
-<meta property="og:site_name" content="IKTINOS">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="800">
-<meta property="og:image:alt" content="Το IKTINOS: κάτοψη και 3D μοντέλο κτιρίου">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IKTINOS · Αρχιτεκτονικά, στατικά, Η/Μ σε ένα μοντέλο">
-<meta name="twitter:description" content="Από την κάτοψη στον ξυλότυπο, στα δίκτυα και στο εργοτάξιο. Ένα μοντέλο για όλο το κτίριο.">
-<meta name="twitter:image" content="https://iktinos.eu/img/intro_poster.jpg">
-<meta property="og:locale" content="el_GR">
-<meta property="og:locale:alternate" content="en_GB">
-<meta name="theme-color" content="#0a1220">
-<link rel="icon" type="image/png" href="img/mark.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="site.css?v=2">
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "Organization",
-   "@id": "https://iktinos.eu/#org",
-   "name": "IKTINOS",
-   "url": "https://iktinos.eu/",
-   "logo": "https://iktinos.eu/img/mark.png",
-   "email": "info@iktinos.eu"
-  },
-  {
-   "@type": "WebSite",
-   "@id": "https://iktinos.eu/#site",
-   "name": "IKTINOS",
-   "url": "https://iktinos.eu/",
-   "inLanguage": [
-    "el",
-    "en"
-   ],
-   "publisher": {
-    "@id": "https://iktinos.eu/#org"
-   }
-  },
-  {
-   "@type": "SoftwareApplication",
-   "@id": "https://iktinos.eu/#app",
-   "name": "IKTINOS",
-   "url": "https://iktinos.eu/",
-   "applicationCategory": "DesignApplication",
-   "operatingSystem": "Windows, Android",
-   "inLanguage": [
-    "el",
-    "en"
-   ],
-   "description": "Λογισμικό μελετών κτιρίων που κρατά ένα μοντέλο για όλο το κτίριο: κάτοψη, 3D, φέρων οργανισμός κατά EN 1998-1, Η/Μ, ενεργειακός έλεγχος και εργοτάξιο. Έκδοση beta, υπό ανάπτυξη.",
-   "image": "https://iktinos.eu/img/intro_poster.jpg",
-   "publisher": {
-    "@id": "https://iktinos.eu/#org"
-   }
-  },
-  {
-   "@type": "VideoObject",
-   "name": "Ένα σπίτι από το μηδέν, με τη σειρά της οικοδομής",
-   "description": "Καταγραφή του IKTINOS: τοίχοι, κουφώματα, πλάκα, όροφος, σκάλα και κεραμοσκεπή, από την κάτοψη ως το 3D.",
-   "thumbnailUrl": "https://iktinos.eu/img/toixoi_poster.jpg",
-   "contentUrl": "https://iktinos.eu/img/toixoi.mp4",
-   "uploadDate": "2026-11-24T23:27:23Z",
-   "duration": "PT1M17S",
-   "inLanguage": "el"
-  }
- ]
-}
-</script>
-</head>
-<body>
+<meta property="og:type" content="website"><meta property="og:url" content="https://iktinos.eu/"><meta property="og:site_name" content="IKTINOS">
+<meta property="og:title" content="IKTINOS · Ένα μοντέλο για όλο το κτίριο"><meta property="og:description" content="Το IKTINOS κρατά όλο το κτίριο σε ένα μοντέλο: αρχιτεκτονικά, δίκτυα Η/Μ, υλικά και επιμέτρηση. Δείτε τρία κτίρια χτισμένα στο πρόγραμμα. Έκδοση beta.">
+<meta property="og:image" content="https://iktinos.eu/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Τριώροφη πολυκατοικία σχεδιασμένη στο IKTINOS"><meta property="og:locale" content="el_GR"><meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="IKTINOS · Ένα μοντέλο για όλο το κτίριο">
+<meta name="twitter:description" content="Το IKTINOS κρατά όλο το κτίριο σε ένα μοντέλο: αρχιτεκτονικά, δίκτυα Η/Μ, υλικά και επιμέτρηση. Δείτε τρία κτίρια χτισμένα στο πρόγραμμα. Έκδοση beta."><meta name="twitter:image" content="https://iktinos.eu/img/og.jpg">
+<meta name="theme-color" content="#0f1210"><link rel="icon" type="image/png" href="img/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://iktinos.eu/#org", "name": "IKTINOS", "url": "https://iktinos.eu/", "logo": "https://iktinos.eu/img/mark.png", "email": "info@iktinos.eu"}, {"@type": "WebSite", "@id": "https://iktinos.eu/#site", "name": "IKTINOS", "url": "https://iktinos.eu/", "inLanguage": ["el", "en"], "publisher": {"@id": "https://iktinos.eu/#org"}}, {"@type": "SoftwareApplication", "@id": "https://iktinos.eu/#app", "name": "IKTINOS", "applicationCategory": "DesignApplication", "operatingSystem": "Windows", "description": "Το IKTINOS κρατά όλο το κτίριο σε ένα μοντέλο: αρχιτεκτονικά, δίκτυα Η/Μ, υλικά και επιμέτρηση. Δείτε τρία κτίρια χτισμένα στο πρόγραμμα. Έκδοση beta.", "url": "https://iktinos.eu/", "image": "https://iktinos.eu/img/og.jpg", "publisher": {"@id": "https://iktinos.eu/#org"}}]}</script>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}.wrap{max-width:var(--w,1180px);margin:0 auto;padding:0 24px}
+h1,h2,h3{text-wrap:balance;margin:0}p{margin:0}figure{margin:0}ul{list-style:none;margin:0;padding:0}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tasks li{display:flex;gap:16px;justify-content:space-between;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+.tasks b{font-weight:600}.tasks p{color:var(--muted);font-size:.92em;margin-top:2px}
+.tasks em{font-style:normal;font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;padding:3px 8px;border:1px solid currentColor;border-radius:var(--r,2px);color:var(--ok)}
+.tasks .s-inprogress em,.tasks .s-check em{color:var(--warn)}.tasks .s-next em{color:var(--muted)}
+.phones{display:flex;gap:14px}.phones img{width:30%;border-radius:14px;border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#top"><img src="img/mark.png" alt=""><b>IKTINOS</b></a>
-    <span class="chip">ΕΚΔΟΣΗ ΑΝΑΠΤΥΞΗΣ</span>
-    <nav class="main" aria-label="Κύριο μενού"><a href="#erga">Έργα</a><a href="#elegxoi">Έλεγχοι</a><a href="#toixoi">Θέματα</a><a href="#stadia">Στάδια</a><a href="#site">IKTINOS SITE</a></nav>
-    <div class="lang" aria-label="Γλώσσα"><span aria-current="true">ΕΛ</span><a href="en/" hreflang="en" lang="en">EN</a></div>
-    <a class="btn primary" href="#beta">Πρόσβαση δοκιμής</a>
-  </div>
-</header>
-<div class="strip"><div class="wrap">
-  <span>ΜΟΝΤΕΛΟ: <b>ΕΝΑ</b> · 2D ↔ 3D</span><span>EN 1998-1 + ΕΛΛΗΝΙΚΟ ΠΑΡΑΡΤΗΜΑ</span><span>ΤΟΤΕΕ 20701</span><span>IFC4 · DXF · PDF</span><span>ΤΕΣΤ: <b>3.800+</b> ΑΥΤΟΜΑΤΑ</span>
-</div></div>
+:root{--bg:#0f1210;--ink:#f1ede4;--muted:#a3a79c;--line:#2c322d;--accent:#d9a441;--ok:#8fcf9f;--warn:#e9b45c;--card:#171b18;
+--sans:'Manrope',system-ui,sans-serif;--serif:'GFS Didot',Georgia,serif;--r:99px;--w:1280px}
+.top{position:absolute;inset:0 0 auto 0;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:22px 32px}
+.brand{display:flex;gap:10px;align-items:center;font-weight:800;letter-spacing:.2em;font-size:.9rem}.brand img{width:26px;filter:brightness(0) invert(1)}
+.top a.cta{border:1px solid rgba(255,255,255,.6);padding:9px 18px;border-radius:99px;text-decoration:none;font-size:.85rem;backdrop-filter:blur(6px)}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,18,16,.55) 0,rgba(15,18,16,0) 30%,rgba(15,18,16,.2) 55%,var(--bg) 100%)}
+.hero .in{position:relative;z-index:2;padding:0 32px 56px;max-width:900px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,6.4vw,5.6rem);line-height:1}
+.hero p{font-size:1.15rem;max-width:52ch;margin:18px 0 26px;color:#dedace}
+.btn{display:inline-block;background:var(--accent);color:#15130c;padding:14px 26px;border-radius:99px;font-weight:700;text-decoration:none}
+.btn:hover{background:#efc063}
+.eyebrow{font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.nums{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border-block:1px solid var(--line)}
+.num{background:var(--bg);padding:26px 22px}.num b{font-family:var(--serif);font-size:2.6rem;font-weight:400;display:block;line-height:1.1}.num span{display:block;font-weight:600;font-size:.9rem}.num small{color:var(--muted);font-size:.78rem}
+section.blk{padding:88px 0 0}.blk>.wrap>h2,.hd h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4vw,3.2rem);line-height:1.08;margin:10px 0 12px}
+.hd p{color:var(--muted);max-width:62ch}
+.bld{margin-top:72px}.bld .big{position:relative}.bld .big img{width:100%;aspect-ratio:16/8;object-fit:cover;border-radius:6px}
+.bld .cap{display:grid;grid-template-columns:5fr 7fr;gap:48px;margin-top:28px}.bld h3{font-family:var(--serif);font-weight:400;font-size:2.2rem;line-height:1.1}.bld .cap p{color:var(--muted);margin-top:10px}
+.bf{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 24px}.bf b{font-size:1.5rem;font-weight:700;display:block}.bf span{font-size:.8rem;color:var(--muted)}
+.strip{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:28px}.strip figure img{aspect-ratio:16/10;object-fit:cover;border-radius:4px;background:#fff}
+figcaption{font-size:.76rem;color:var(--muted);padding-top:6px}
+.tgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:40px;align-items:start}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:200px 1fr;gap:18px;align-items:center;padding:0 18px 0 0}summary::-webkit-details-marker{display:none}
+summary img{width:200px;height:124px;object-fit:cover;background:#fff}summary b{font-size:1.1rem;display:block}summary span{font-size:.85rem;color:var(--muted)}summary i{font-style:normal;color:var(--accent);font-size:.78rem;font-weight:700}
+details[open] summary{border-bottom:1px solid var(--line)}details .tasks{padding:4px 20px 14px}details .tasks li:first-child{border:0}.note{margin:14px 20px 0;padding:12px 14px;border-left:3px solid var(--warn);background:#221d12;font-size:.9rem;color:#e6dcc6}
+.lib{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:36px;align-items:center}.lib img{border-radius:6px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.chips li{border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:.88rem}.chips b{color:var(--accent);margin-left:6px}
+.rules,.siteapp{padding:88px 0 0}.rules h2,.siteapp h2,.access h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,3.4vw,2.7rem);line-height:1.1;margin-bottom:12px}
+.rules p,.siteapp p{color:var(--muted);max-width:66ch}.grades{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:26px 0;border-radius:8px;overflow:hidden}
+.grades li{background:var(--card);padding:18px}.grades b{font-family:var(--serif);font-size:2.2rem;font-weight:400;display:block}.grades span{font-size:.8rem;color:var(--muted)}.fine{font-size:.82rem}
+.siteapp .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.access{margin-top:96px;padding:88px 0;background:#1a1711;border-top:1px solid var(--line);text-align:center}.access p{color:var(--muted);max-width:56ch;margin:0 auto}.access .btn{margin:24px 0 12px}.mail strong{color:var(--ink)}
+footer{padding:26px 32px;font-size:.78rem;color:var(--muted);border-top:1px solid var(--line)}
+@media(max-width:900px){.nums{grid-template-columns:1fr 1fr}.bld .cap,.tgrid,.lib,.siteapp .wrap{grid-template-columns:1fr;gap:24px}.strip{grid-template-columns:1fr 1fr}.grades{grid-template-columns:1fr 1fr}
+summary{grid-template-columns:110px 1fr}summary img{width:110px;height:90px}.hero .in,.top{padding-inline:20px}section.blk,.rules,.siteapp{padding-top:60px}}
 
-<main id="top">
-  <div class="opener">
-    <video id="opener-video" autoplay muted playsinline preload="auto" poster="img/intro_poster.jpg" src="img/intro_loop.mp4" aria-label="Ελαιώνας στην Ελλάδα: ένα χέρι σχεδιάζει τον ναό του σήματος, που γίνεται η αρχική σελίδα του IKTINOS"></video>
-    <div class="over"><div class="wrap"><p>Μια γραμμή σε έναν ελαιώνα. Ένα κτίριο, ως τον τελευταίο σωλήνα.</p><span class="t">ΑΠΟ ΤΟ ΒΙΝΤΕΟ ΤΟΥ IKTINOS · ΠΑΞΟΙ, CC0</span></div></div>
-  </div>
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <span class="label">Αρχιτεκτονικά · Στατικά · Η/Μ · Ενέργεια · Εργοτάξιο</span>
-        <h1>Από την κάτοψη στον <span class="hl">ξυλότυπο</span>, στα δίκτυα και στο εργοτάξιο.</h1>
-        <p class="lede">Το IKTINOS κρατά ένα μοντέλο για όλο το κτίριο. Η κάτοψη, το 3D, ο φέρων οργανισμός κατά Ευρωκώδικα 8, τα Η/Μ και ο ενεργειακός έλεγχος διαβάζουν το ίδιο σχέδιο, και κάθε αλλαγή αναιρείται.</p>
-        <div class="pills"><span>2D ↔ 3D</span><span>Έλεγχος συγκρούσεων</span><span>ΣMRc ≥ 1,30 ΣMRb</span><span>ΚΕΝΑΚ</span><span>Γεωδαιτικοί θόλοι</span></div>
-        <div class="ctas"><a class="btn primary" href="#beta">Ζήτησε πρόσβαση δοκιμής</a><a class="btn ghost" href="#toixoi">Δες το βίντεο</a></div>
-      </div>
-
-      <div class="vp" id="erga">
-        <div class="vp-head">
-          <div class="tabs" role="group" aria-label="Έργο">
-            <button type="button" id="t-villa" aria-pressed="true" data-p="villa">S12 · Βίλα</button>
-            <button type="button" id="t-dome" aria-pressed="false" data-p="dome">S13 · Θόλος</button>
-            <button type="button" id="t-off" aria-pressed="false" data-p="off">S14 · Γραφεία</button>
-          </div>
-          <div class="views" role="group" aria-label="Προβολή" id="views"></div>
-        </div>
-        <div class="vp-body">
-          <img id="vp-img" src="img/villa.webp" alt="Τρισδιάστατο μοντέλο βίλας στο IKTINOS" width="1600" height="1000">
-          <span class="scale" id="vp-scale">3D · IKTINOS</span>
-          <span class="coords" id="vp-cap"></span>
-        </div>
-        <div class="insp" id="insp"></div>
-        <div class="vp-note">Όλες οι εικόνες και οι τιμές είναι από τα μοντέλα S12–S14, που ανοίγουν από το «Άνοιγμα δείγματος».</div>
-      </div>
-    </div>
-  </section>
-
-  <section id="elegxoi" style="padding-top:0">
-    <div class="wrap">
-      <div class="head">
-        <span class="label">Πύλη ποιότητας</span>
-        <h2>Ο ίδιος έλεγχος σε κάθε έργο</h2>
-        <p>Το IKTINOS ελέγχει κάθε έργο με τους ίδιους κανόνες και δείχνει το πρόβλημα στην κάτοψη. Οι τιμές είναι μετά την εντολή «Υπολογισμός φέροντα».</p>
-      </div>
-      <div class="tablewrap"><table class="checks">
-        <thead><tr><th>Έλεγχος</th><th>S12 βίλα</th><th>S13 θόλος</th><th>S14 γραφεία</th></tr></thead>
-        <tbody>
-          <tr><td>Κόμβοι ΣMRc / ΣMRb ≥ 1,30, και στην κορυφή</td><td class="n ok">51 / 51 · ελάχ. 1,33</td><td class="n ok">66 / 66 · ελάχ. 1,30</td><td class="n ok">32 / 32 · ελάχ. 1,31</td></tr>
-          <tr><td>Ύδρευση: κρύο και ζεστό σε ένα δίκτυο</td><td class="n ok">ναι</td><td class="n ok">ναι</td><td class="n ok">ναι</td></tr>
-          <tr><td>Αποθήκευση → κλείσιμο → άνοιγμα χωρίς απώλειες</td><td class="n ok">ναι</td><td class="n ok">ναι</td><td class="n ok">ναι</td></tr>
-        </tbody>
-      </table></div>
-    </div>
-  </section>
-
-<!-- THEMES:START -->
-  <div class="wrap themes-layout"><nav class="side" aria-label="Θέματα"><span class="label">Θέματα</span><a href="#toixoi" data-for="toixoi"><span class="no">01</span><b>Τοίχοι, όροφος, στέγη</b><span class="cnt"><i class="ok" title="Διαθέσιμο">8</i></span></a><a href="#statika" data-for="statika"><span class="no">02</span><b>Στατικά</b><span class="cnt"><i class="ok" title="Διαθέσιμο">5</i><i class="wip" title="Σε εξέλιξη">1</i><i class="next" title="Επόμενο στάδιο">2</i></span></a><a href="#ydravlika" data-for="ydravlika"><span class="no">03</span><b>Υδραυλικά</b><span class="cnt"><i class="ok" title="Διαθέσιμο">4</i><i class="next" title="Επόμενο στάδιο">2</i></span></a><a href="#ilektrologika" data-for="ilektrologika"><span class="no">04</span><b>Ηλεκτρολογικά</b><span class="cnt"><i class="ok" title="Διαθέσιμο">6</i></span></a><a href="#fotismos" data-for="fotismos"><span class="no">05</span><b>Φωτισμός</b><span class="cnt"><i class="ok" title="Διαθέσιμο">4</i></span></a><a href="#thermansi" data-for="thermansi"><span class="no">06</span><b>Θέρμανση</b><span class="cnt"><i class="ok" title="Διαθέσιμο">6</i></span></a><a href="#stoudio" data-for="stoudio"><span class="no">07</span><b>Στούντιο κουζίνας</b><span class="cnt"><i class="ok" title="Διαθέσιμο">4</i><i class="next" title="Επόμενο στάδιο">1</i></span></a><a href="#ylika" data-for="ylika"><span class="no">08</span><b>Υλικά</b><span class="cnt"><i class="ok" title="Διαθέσιμο">5</i></span></a><a href="#ergolavos" data-for="ergolavos"><span class="no">09</span><b>Εργολάβος και ανακαίνιση</b><span class="cnt"><i class="ok" title="Διαθέσιμο">3</i><i class="wip" title="Σε εξέλιξη">1</i></span></a><a href="#epimetrisi" data-for="epimetrisi"><span class="no">10</span><b>Πίνακες υλικών ανά εργασία</b><span class="cnt"><i class="ok" title="Διαθέσιμο">3</i></span></a><a href="#ti-einai" data-for="ti-einai"><span class="no">11</span><b>Τι είναι το IKTINOS</b><span class="cnt"><i class="ok" title="Διαθέσιμο">8</i></span></a><span class="legend"><span class="stg ok">Διαθέσιμο</span><span class="stg wip">Σε εξέλιξη</span><span class="stg next">Επόμενο στάδιο</span></span></nav><div class="themes-main">
-  <section id="toixoi" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Θέμα 1 · Τοίχοι, όροφος, στέγη</span><h2>Ένα σπίτι από το μηδέν, με τη σειρά της οικοδομής</h2></div>
-      <div class="theme-stack"><div class="theme-media"><video controls playsinline preload="metadata" poster="img/toixoi_poster.jpg" src="img/toixoi.mp4" aria-label="Ένα σπίτι από το μηδέν, με τη σειρά της οικοδομής"></video></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Εργασία</th><th>Πού στο πρόγραμμα</th><th>Κανόνας · πηγή</th><th>Στάδιο</th></tr></thead><tbody><tr class="ok" data-t="0"><td data-h="Εργασία"><button type="button"><b>Νέα σύνθεση τοίχου</b><i>0:00</i></button><span class="d">Πέτρα εμφανής έξω, σοβάς μόνο μέσα· με ή χωρίς σοβά, με ή χωρίς θερμομόνωση — το πάχος του τοίχου αλλάζει μαζί.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Τοίχος ▾ ▸ Είδος τοίχου ▸ ＋ Νέα σύνθεση</td><td data-h="Κανόνας · πηγή" class="r">λ ανά στρώση από ΤΟΤΕΕ 20701-2</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok" data-t="5"><td data-h="Εργασία"><button type="button"><b>Τύπος για έξω, τύπος για μέσα</b><i>0:05</i></button><span class="d">Ο τύπος διαλέγεται πριν· περίγραμμα με συνεχόμενα κλικ, εσωτερικοί τούβλο 13 cm χωρίς να ξαναλλάξεις.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Τοίχος ▾ ▸ Είδος τοίχου</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok" data-t="18"><td data-h="Εργασία"><button type="button"><b>Κουφώματα</b><i>0:18</i></button><span class="d">Εξώπορτα, εσωτερικές πόρτες, παράθυρα με κλικ πάνω στον τοίχο· υλικό κουφώματος και υαλοπίνακας σε υπομενού.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Κατασκευή ▸ Ανοίγματα</td><td data-h="Κανόνας · πηγή" class="r">υαλοπίνακες ΤΟΤΕΕ 20701-1</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok" data-t="26"><td data-h="Εργασία"><button type="button"><b>Βοηθός ▸ Ολοκλήρωση με πλάκα</b><i>0:26</i></button><span class="d">Πλάκα, δάπεδα, οροφές, δώμα με μία εντολή και μία αναίρεση. Επιλέγετε εσείς, ο Βοηθός βοηθά· η σύνδεση με AI δεν είναι υποχρεωτική.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Έργο ▸ Ολοκλήρωση κτιρίου…</td><td data-h="Κανόνας · πηγή" class="r">τοπικοί κανόνες του IKTINOS</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok" data-t="31"><td data-h="Εργασία"><button type="button"><b>Ο όροφος ανεβαίνει μόνος του</b><i>0:31</i></button><span class="d">Οι εξωτερικοί τοίχοι ανεβαίνουν· δύο δωμάτια, μπαλκόνι, πέργκολα ξύλινη. Η στέγη ανεβαίνει στην κορυφή του νέου ορόφου.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Έργο ▸ Όροφοι ▸ Όροφος</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok" data-t="54"><td data-h="Εργασία"><button type="button"><b>Σκάλα με «φάντασμα»</b><i>0:54</i></button><span class="d">Η σκάλα ακολουθεί τον κέρσορα πριν τοποθετηθεί: τύπος, ρίχτια, ύψος φαίνονται πριν το κλικ.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Κατασκευή ▸ Σκάλα·Ράμπα ▸ Σκάλα</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok" data-t="58"><td data-h="Εργασία"><button type="button"><b>Κεραμοσκεπή και 3D</b><i>0:58</i></button><span class="d">Δεύτερη Ολοκλήρωση με κεραμοσκεπή· ξυλεία και μονώσεις στέγης από τις Ιδιότητες.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Έργο ▸ Ολοκλήρωση κτιρίου…</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok" data-img="img/geodesic.webp"><td data-h="Εργασία"><button type="button"><b>Θόλοι και γεωδαιτικός σκελετός</b></button><span class="d">Θόλος με κλικ στο κέντρο ή πάνω σε άλλους θόλους· σκελετός V1–V8 από τις Ιδιότητες του θόλου, κέλυφος από γυαλί.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Κατασκευή ▸ Κέλυφος ▸ Θόλοι Bio-Spectre</td><td data-h="Κανόνας · πηγή" class="r">γεωδαιτική σφαίρα κλάσης I (εικοσάεδρο)</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr></tbody></table></div><p class="fine">Καταγραφή του πραγματικού προγράμματος· το χρονόμετρο μετρά τον χρόνο του προγράμματος. Κλικ σε εργασία = το βίντεο πηγαίνει εκεί.</p></div>
-    </div>
-  </section>
-  <section id="statika" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Θέμα 2 · Στατικά</span><h2>Τι κάνει μόνο του, τι αλλάζει ο μηχανικός</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="img/oplismos_kolona_tab3.webp" alt="Τι κάνει μόνο του, τι αλλάζει ο μηχανικός" loading="lazy" data-swap width="1100" height="720"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Εργασία</th><th>Πού στο πρόγραμμα</th><th>Κανόνας · πηγή</th><th>Στάδιο</th></tr></thead><tbody><tr class="ok" data-img="img/frame.webp"><td data-h="Εργασία"><button type="button"><b>Υπολογισμός φέροντα</b></button><span class="d">Κολόνες, δοκάρια, βάσεις από τους τοίχους, με μία εντολή.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Κατασκευή ▸ Φέρων οργανισμός ▸ Υπολογισμός φέροντα</td><td data-h="Κανόνας · πηγή" class="r">EN 1998-1 + ελληνικό παράρτημα</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok" data-img="img/oplismos_kolona_tab2.webp"><td data-h="Εργασία"><button type="button"><b>Στατικά μέλους</b></button><span class="d">N, V, M ανά συνδυασμό· μπάρες εκμετάλλευσης σε κάμψη, τέμνουσα, βέλος, λυγηρότητα.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Ιδιότητες κολόνας / δοκού ▸ Λεπτομέρειες / Ανάλυση</td><td data-h="Κανόνας · πηγή" class="r">EN 1992-1-1</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok" data-img="img/oplismos_kolona_tab3.webp"><td data-h="Εργασία"><button type="button"><b>Οπλισμός και τσέρκια</b></button><span class="d">Ράβδοι ανά πλευρά, πυκνότητα στην κρίσιμη περιοχή· περιμετρικό, διπλό, «Η», ρόμβος — τα σκέλη μετρούν στη διάτμηση.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Στατικά μέλους ▸ Οπλισμός</td><td data-h="Κανόνας · πηγή" class="r">EN 1992-1-1 §9.2.2</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok" data-img="img/oplismos_dokos_tab3.webp"><td data-h="Εργασία"><button type="button"><b>Αλλαγή διατομής και οπλισμού</b></button><span class="d">Ο μηχανικός αλλάζει μεγέθη και ράβδους· ο έλεγχος ξανατρέχει αμέσως, «Εφαρμογή» με μία αναίρεση.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Κατασκευή ▸ Φέρων οργανισμός ▸ Διατομές</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok" data-img="img/formwork.webp"><td data-h="Εργασία"><button type="button"><b>Κόμβοι και ξυλότυπος</b></button><span class="d">Ικανοτικός έλεγχος κόμβων ΣMRc ≥ 1,30·ΣMRb, και στην κορυφή· φύλλο ξυλοτύπου σε PDF.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Στατική ανάλυση φέροντος οργανισμού… · δεξί κλικ ▸ Φύλλο ξυλοτύπου (PDF)</td><td data-h="Κανόνας · πηγή" class="r">EN 1998-1 §4.4.2.3</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="wip"><td data-h="Εργασία"><b>Πρόσθετος οπλισμός με υπολογισμό</b><span class="d">Κολόνα: ράβδοι επιπλέον· δοκός: πάνω στη στήριξη, κάτω στο άνοιγμα, με μήκος.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Στατικά μέλους ▸ Οπλισμός</td><td data-h="Κανόνας · πηγή" class="r">EN 1992-1-1</td><td data-h="Στάδιο"><span class="stg wip">Σε εξέλιξη</span></td></tr><tr class="next"><td data-h="Εργασία"><b>Κόμβοι και ανάλυση φορτίων στο ίδιο παράθυρο</b><span class="d">Ως υπομενού του «Στατικά μέλους».</span></td><td data-h="Πού στο πρόγραμμα" class="w">Στατικά μέλους</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg next">Επόμενο στάδιο</span></td></tr><tr class="next"><td data-h="Εργασία"><b>Λοξός άξονας</b><span class="d">Κολόνα στραμμένη κατά θ, τοπικοί άξονες u / v, δοκοί υπό γωνία· η ανάλυση ήδη διαβάζει τη στροφή.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Ιδιότητες κολόνας</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg next">Επόμενο στάδιο</span></td></tr></tbody></table></div></div>
-    </div>
-  </section>
-  <section id="ydravlika" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Θέμα 3 · Υδραυλικά</span><h2>Ύδρευση και αποχέτευση πάνω στην κάτοψη</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="img/villa_plan_mep.webp" alt="Ύδρευση και αποχέτευση πάνω στην κάτοψη" loading="lazy" data-swap width="1200" height="1392"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Εργασία</th><th>Πού στο πρόγραμμα</th><th>Κανόνας · πηγή</th><th>Στάδιο</th></tr></thead><tbody><tr class="ok"><td data-h="Εργασία"><b>Υδραυλικά σημεία</b><span class="d">Λεκάνη, νιπτήρας, ντουζιέρα, μπανιέρα, νεροχύτης, πλυντήρια, θερμοσίφωνας ηλεκτρικός ή ηλιακός.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Μηχανολογικά ▸ Ύδρευση</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Ύδρευση σε ένα δίκτυο</b><span class="d">Κρύο και ζεστό διαδρομολογούνται μαζί, ανά όροφο, από τις θέσεις των σημείων.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Μηχανολογικά ▸ Ύδρευση</td><td data-h="Κανόνας · πηγή" class="r">προμελέτη διάταξης — όχι υδραυλικός υπολογισμός EN 806-3</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Αποχέτευση με κλίση</b><span class="d">Κλάδοι Φ40 / 50 / 100 με κλίση 2 % προς τη στήλη· στήλη Φ100 ως 4 l/s, αλλιώς Φ125· σιφώνι, φρεάτιο.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Μηχανολογικά ▸ Αποχέτευση</td><td data-h="Κανόνας · πηγή" class="r">EN 12056-2, σύστημα I</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Συγκρούσεις και χιτώνια</b><span class="d">Κλικ σε γραμμή = η κάτοψη με ζουμ και κόκκινο σημάδι εκεί που είναι.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Λίστες ▸ Συγκρούσεις / Χιτώνια</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="next"><td data-h="Εργασία"><b>Πρόταση λύσης ανά σύγκρουση</b><span class="d">Για κάθε είδος σύγκρουσης, η λύση που προτείνεται.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Λίστες ▸ Συγκρούσεις</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg next">Επόμενο στάδιο</span></td></tr><tr class="next"><td data-h="Εργασία"><b>Επεξήγηση ανά σύνδεση</b><span class="d">Διάμετρος, κλίση και λόγος για κάθε σύνδεση του δικτύου.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Μηχανολογικά ▸ Αποχέτευση</td><td data-h="Κανόνας · πηγή" class="r">EN 12056-2</td><td data-h="Στάδιο"><span class="stg next">Επόμενο στάδιο</span></td></tr></tbody></table></div></div>
-    </div>
-  </section>
-  <section id="ilektrologika" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Θέμα 4 · Ηλεκτρολογικά</span><h2>Σημεία, κυκλώματα, πίνακες, παροχές</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="img/villa_mep.webp" alt="Σημεία, κυκλώματα, πίνακες, παροχές" loading="lazy" data-swap width="1200" height="771"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Εργασία</th><th>Πού στο πρόγραμμα</th><th>Κανόνας · πηγή</th><th>Στάδιο</th></tr></thead><tbody><tr class="ok"><td data-h="Εργασία"><b>Σημεία και κυκλώματα</b><span class="d">Πρίζες, διακόπτες, ροοστάτες, διακόπτης μοτέρ· επαναρίθμηση κυκλωμάτων.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Ηλεκτρολογικά ▸ Ισχυρά·πίνακες</td><td data-h="Κανόνας · πηγή" class="r">φωτισμός 10 A / 1,5 mm² ≤ 10 σημεία · πρίζες 16 A / 2,5 mm² ≤ 6 — ΕΛΟΤ HD 60364</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Πίνακες ανά όροφο</b><span class="d">Ηλεκτρικός πίνακας, υποπίνακες ορόφων αυτόματα, χάρτης σωληνώσεων.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Ηλεκτρολογικά ▸ Ισχυρά·πίνακες</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Παροχές εξοπλισμού</b><span class="d">Λέβητας, αντλία θερμότητας, μηχανοστάσιο πισίνας.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Ηλεκτρολογικά ▸ Παροχές</td><td data-h="Κανόνας · πηγή" class="r">πισίνα: HD 60364-7-702</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Ασθενή</b><span class="d">RJ45, TV / SAT, Wi-Fi οροφής, rack.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Ηλεκτρολογικά ▸ Ασθενή (δίκτυο·TV)</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Σύστημα ελέγχου KNX</b><span class="d">Επιλογή του πελάτη, προεπιλογή συμβατικό On/Off· με KNX οι διακόπτες γίνονται μπουτόν στο bus, φωτιστικά DALI-2 σε gateway.</span></td><td data-h="Πού στο πρόγραμμα" class="w">καρτέλα «Ηλεκτρ. πίνακας» ▸ Σύστημα ελέγχου</td><td data-h="Κανόνας · πηγή" class="r">KNX (EN 50090)· όρια bus προς έλεγχο από μηχανικό</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Ανάλυση και κόστος</b><span class="d">Σχέδιο και κόστος των ηλεκτρολογικών.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Ηλεκτρολογικά ▸ Ανάλυση ηλεκτρολογικών</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr></tbody></table></div></div>
-    </div>
-  </section>
-  <section id="fotismos" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Θέμα 5 · Φωτισμός</span><h2>Ένταση και κατεύθυνση, ρυθμισμένα στο κτίριο</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="img/02_3d.webp" alt="Ένταση και κατεύθυνση, ρυθμισμένα στο κτίριο" loading="lazy" data-swap width="1400" height="900"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Εργασία</th><th>Πού στο πρόγραμμα</th><th>Κανόνας · πηγή</th><th>Στάδιο</th></tr></thead><tbody><tr class="ok"><td data-h="Εργασία"><b>Φωτιστικά</b><span class="d">Οροφής, χωνευτό, σποτ, απλίκα, wall washer, κρυφός με ταινία LED.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Ηλεκτρολογικά ▸ Φωτισμός</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Ένταση και χρώμα</b><span class="d">Φωτεινή ροή (lm), θερμοκρασία (K), δέσμη, ροοστάτης.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Ιδιότητες φωτιστικού</td><td data-h="Κανόνας · πηγή" class="r">μόνο από το φύλλο του κατασκευαστή — το πρόγραμμα δεν βάζει τυπικές τιμές</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Κατεύθυνση σποτ</b><span class="d">Κλίση και αζιμούθιο από το παράθυρο φωτισμού, όχι από το φωτιστικό· λίστα κατευθύνσεων για αντιγραφή.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Ηλεκτρολογικά ▸ Φωτισμός ▸ Φώτα του έργου</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Φως ανά χώρο</b><span class="d">Ρύθμιση των φώτων του έργου ανά χώρο, στο 3D.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Ηλεκτρολογικά ▸ Φωτισμός ▸ Φώτα του έργου: ρύθμιση ανά χώρο…</td><td data-h="Κανόνας · πηγή" class="r">όχι φωτοτεχνική μελέτη</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr></tbody></table></div></div>
-    </div>
-  </section>
-  <section id="thermansi" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Θέμα 6 · Θέρμανση</span><h2>Ενδοδαπέδια, σώματα ή fan coil</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="img/05_mep.webp" alt="Ενδοδαπέδια, σώματα ή fan coil" loading="lazy" data-swap width="1600" height="1000"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Εργασία</th><th>Πού στο πρόγραμμα</th><th>Κανόνας · πηγή</th><th>Στάδιο</th></tr></thead><tbody><tr class="ok"><td data-h="Εργασία"><b>Επιλογή συστήματος</b><span class="d">Ενδοδαπέδια, καλοριφέρ ή fan coil· πηγή: λέβητας ή αντλία θερμότητας.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Μηχανολογικά ▸ Θέρμανση ▸ Σύστημα θέρμανσης</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Σε κάθε χώρο, αυτόματα</b><span class="d">Σώματα ή fan coil σε κάθε χώρο· το fan coil και στην Ψύξη.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Μηχανολογικά ▸ Θέρμανση</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Ενδοδαπέδια</b><span class="d">Βήμα βρόχων, συλλέκτες, βρόχοι ανά χώρο· μήκη από τη γεωμετρία.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Μηχανολογικά ▸ Θέρμανση ▸ Βήμα βρόχων ενδοδαπέδιας…</td><td data-h="Κανόνας · πηγή" class="r">βήμα που δηλώνει ο χρήστης</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Διανομή</b><span class="d">Δισωλήνιο με κλάδους ή συλλέκτες ανά όροφο.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Μηχανολογικά ▸ Θέρμανση ▸ Διανομή</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Θερμοκρασίες και ενδεικτική ισχύς</b><span class="d">Θερμοκρασίες σχεδιασμού ανά έργο, ενδεικτική ισχύς.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Μηχανολογικά ▸ Θέρμανση</td><td data-h="Κανόνας · πηγή" class="r">ενδεικτική — όχι μελέτη θέρμανσης EN 12831-1</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Ήλιος και άνεμος</b><span class="d">Ώρες ηλιασμού και σκίαση ανά κούφωμα, άνεμος της περιοχής, μπαλκόνια.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Σχέδια ▸ Ήλιος και άνεμος</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr></tbody></table></div></div>
-    </div>
-  </section>
-  <section id="stoudio" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Θέμα 7 · Στούντιο κουζίνας</span><h2>Οι επιλογές αλλάζουν, οι Ιδιότητες δίπλα</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="img/studio_kouzina_1.webp" alt="Οι επιλογές αλλάζουν, οι Ιδιότητες δίπλα" loading="lazy" data-swap width="1400" height="875"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Εργασία</th><th>Πού στο πρόγραμμα</th><th>Κανόνας · πηγή</th><th>Στάδιο</th></tr></thead><tbody><tr class="ok" data-img="img/studio_kouzina_1.webp"><td data-h="Εργασία"><button type="button"><b>Ξεχωριστό 3D Στούντιο</b></button><span class="d">Διαλέγεις χώρο στην κάτοψη· το έργο δεν αλλάζει μέχρι την «Εφαρμογή».</span></td><td data-h="Πού στο πρόγραμμα" class="w">Κουζίνα·ντουλάπα ▸ Κουζίνα·μπάνιο ▸ Στούντιο κουζίνας 3D…</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok" data-img="img/studio_kouzina_2.webp"><td data-h="Εργασία"><button type="button"><b>Επιλογές με εικόνες</b></button><span class="d">Πορτάκια, χρώματα, πάγκος, μηχανισμοί, πλακάκι πίσω από τον πάγκο.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Στούντιο</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok" data-img="img/studio_kouzina_3.webp"><td data-h="Εργασία"><button type="button"><b>Νησίδα και παράθυρα</b></button><span class="d">Η κουζίνα ακολουθεί τα παράθυρα του χώρου· νησίδα με σκαμπό· εφαρμογή με μία αναίρεση.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Στούντιο</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Στούντιο μπάνιου</b><span class="d">Η ίδια ροή για το μπάνιο.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Κουζίνα·ντουλάπα ▸ Κουζίνα·μπάνιο ▸ Στούντιο μπάνιου 3D…</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="next"><td data-h="Εργασία"><b>Η κουζίνα ως ομάδα</b><span class="d">Μετά την «Εφαρμογή» μετακινείται ολόκληρη· «Διάλυση» για να δουλέψεις κάθε κομμάτι — και για έπιπλα.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Στούντιο</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg next">Επόμενο στάδιο</span></td></tr></tbody></table></div></div>
-    </div>
-  </section>
-  <section id="ylika" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Θέμα 8 · Υλικά</span><h2>Υλικό από φωτογραφία, αρμοί, τρόπος τοποθέτησης</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="img/ylika_vivliothiki.webp" alt="Υλικό από φωτογραφία, αρμοί, τρόπος τοποθέτησης" loading="lazy" data-swap width="900" height="600"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Εργασία</th><th>Πού στο πρόγραμμα</th><th>Κανόνας · πηγή</th><th>Στάδιο</th></tr></thead><tbody><tr class="ok"><td data-h="Εργασία"><b>Βιβλιοθήκη υλικών</b><span class="d">Μικρό παράθυρο δίπλα στο 3D: κατηγορίες, αναζήτηση, σε όλο τον τοίχο ή σε μία πλευρά.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Βιβλιοθήκη ▸ Υλικά ▸ Υλικό στο επιλεγμένο…</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Υλικό από φωτογραφία</b><span class="d">Πέτρα, ξύλο, πλακάκι από JPG / PNG με πραγματικό πλάτος και ύψος· ταξιδεύει μέσα στο έργο.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Επεξεργασία υλικού ▸ Εικόνα…</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Αρμοί</b><span class="d">Πάχος αρμού σε mm και χρώμα αρμού, μέγεθος πλακιδίου.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Επεξεργασία υλικού ▸ Με μοτίβο</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Τρόπος τοποθέτησης</b><span class="d">Σε κάνναβο, μισό (τούβλο), ένα τρίτο (σανίδες)· φορά 0° / 90°· αργολιθοδομή, λαξευτή, πολυγωνική, πλακοειδής πέτρα.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Επεξεργασία υλικού ▸ Μοτίβο · Μετατόπιση σειρών</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Ξύλο</b><span class="d">Σανίδες με νερά ξύλου ή συνεχή νερά (επένδυση μελαμίνης).</span></td><td data-h="Πού στο πρόγραμμα" class="w">Επεξεργασία υλικού ▸ Μοτίβο</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr></tbody></table></div></div>
-    </div>
-  </section>
-  <section id="ergolavos" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Θέμα 9 · Εργολάβος και ανακαίνιση</span><h2>Κάτοψη και 3D μαζί, μονώσεις, υπάρχον και νέο</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="img/ergolavos_2d3d.webp" alt="Κάτοψη και 3D μαζί, μονώσεις, υπάρχον και νέο" loading="lazy" data-swap width="1280" height="952"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Εργασία</th><th>Πού στο πρόγραμμα</th><th>Κανόνας · πηγή</th><th>Στάδιο</th></tr></thead><tbody><tr class="ok" data-img="img/ergolavos_2d3d.webp"><td data-h="Εργασία"><button type="button"><b>2D + 3D μαζί</b></button><span class="d">Ένα κουμπί δίπλα στα 2D / 3D: η αλλαγή στην κάτοψη φαίνεται αμέσως στο κτίριο.</span></td><td data-h="Πού στο πρόγραμμα" class="w">κουμπί «2D + 3D μαζί»</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok" data-img="img/ergolavos_monoseis.webp"><td data-h="Εργασία"><button type="button"><b>Μονώσεις ανά επιφάνεια</b></button><span class="d">Θερμομόνωση και στεγάνωση ανά κατηγορία, πάχος, m² από το σχέδιο.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Ενεργειακά ▸ Μονώσεις</td><td data-h="Κανόνας · πηγή" class="r">λ από ΤΟΤΕΕ 20701-2 Πίν. 2</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok" data-img="img/villa_plan.webp"><td data-h="Εργασία"><button type="button"><b>Ανακαίνιση: υφιστάμενα · καθαίρεση · νέα</b></button><span class="d">Κάθε στοιχείο έχει φάση· τα υφιστάμενα δεν πιάνονται για μετακίνηση.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Έργο ▸ Φάσεις (υφιστάμενα·καθαίρεση·νέα)</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="wip"><td data-h="Εργασία"><b>Τσιμεντοκονία στις Μονώσεις</b><span class="d">Γραμμή μόνο για ανάγνωση· η μέτρηση μένει στα Υλικά &amp; εργασίες.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Ενεργειακά ▸ Μονώσεις</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg wip">Σε εξέλιξη</span></td></tr></tbody></table></div></div>
-    </div>
-  </section>
-  <section id="epimetrisi" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Θέμα 10 · Πίνακες υλικών ανά εργασία</span><h2>Εργασίες, υλικά, ποσά και σύνολο από το ίδιο σχέδιο</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="img/04_takeoff.webp" alt="Εργασίες, υλικά, ποσά και σύνολο από το ίδιο σχέδιο" loading="lazy" data-swap width="1400" height="900"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Εργασία</th><th>Πού στο πρόγραμμα</th><th>Κανόνας · πηγή</th><th>Στάδιο</th></tr></thead><tbody><tr class="ok"><td data-h="Εργασία"><b>Επιμέτρηση εργασιών</b><span class="d">Ανά χώρο, από το σχέδιο.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Σχέδια ▸ Επιμετρήσεις·τιμές ▸ Επιμέτρηση εργασιών</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Υλικά ανά επάγγελμα</b><span class="d">Για παραγγελία και προσφορά· λίστα υλικών με τιμές σε Excel.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Σχέδια ▸ Επιμετρήσεις·τιμές ▸ Υλικά τιμές ανά επάγγελμα</td><td data-h="Κανόνας · πηγή" class="r">—</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>Τιμές και προσφορά</b><span class="d">Τιμή ανά μονάδα που δίνει ο χρήστης, σύνολο, PDF με κατόψεις και προσφορά.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Σχέδια ▸ Επιμετρήσεις·τιμές ▸ Τιμές προσφορά…</td><td data-h="Κανόνας · πηγή" class="r">τιμές του χρήστη</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr></tbody></table></div><h3 class="sub">Παράδειγμα πίνακα — ποσά ΥΠΟΘΕΤΙΚΑ</h3><div class="tablewrap"><table class="checks hyp"><thead><tr><th>Εργασία</th><th>Υλικό</th><th>Ποσότητα</th><th>Μονάδα</th><th>€ / μονάδα</th><th>€</th></tr></thead><tbody><tr><td>Τοιχοποιία πέτρας 52 cm</td><td>πέτρα, κονίαμα</td><td class="n">120</td><td>m²</td><td class="n">95</td><td class="n">11.400</td></tr><tr><td>Σοβάς εσωτερικός</td><td>ασβεστοτσιμεντοκονίαμα</td><td class="n">310</td><td>m²</td><td class="n">14</td><td class="n">4.340</td></tr><tr><td>Θερμομόνωση δώματος</td><td>XPS 10 cm</td><td class="n">95</td><td>m²</td><td class="n">22</td><td class="n">2.090</td></tr><tr><td>Τσιμεντοκονία δαπέδου 6 cm</td><td>τσιμεντοκονία</td><td class="n">140</td><td>m²</td><td class="n">12</td><td class="n">1.680</td></tr><tr><td>Αποχέτευση</td><td>σωλήνες PVC Φ40–Φ100</td><td class="n">48</td><td>m</td><td class="n">18</td><td class="n">864</td></tr></tbody><tfoot><tr><td colspan="5">Σύνολο (υποθετικό)</td><td class="n">20.374</td></tr></tfoot></table></div><p class="fine">Οι ποσότητες και οι τιμές του παραδείγματος είναι υποθετικές. Στο πρόγραμμα οι ποσότητες βγαίνουν από το σχέδιο και τις τιμές τις δίνετε εσείς.</p></div>
-    </div>
-  </section>
-  <section id="ti-einai" class="theme" style="padding-top:0">
-    <div>
-      <div class="head"><span class="label">Θέμα 11 · Τι είναι το IKTINOS</span><h2>Ένα μοντέλο για όλο το κτίριο — σε έκδοση beta</h2></div>
-      <div class="theme-stack"><div class="theme-media"><img src="img/00_start.webp" alt="Ένα μοντέλο για όλο το κτίριο — σε έκδοση beta" loading="lazy" data-swap width="1600" height="1000"></div><div class="tablewrap"><table class="ttab"><thead><tr><th>Εργασία</th><th>Πού στο πρόγραμμα</th><th>Κανόνας · πηγή</th><th>Στάδιο</th></tr></thead><tbody><tr class="ok"><td data-h="Εργασία"><b>Ανταλλαγή IFC</b><span class="d">Εξαγωγή IFC για μηχανικούς (BIM)· εισαγωγή IFC με τοίχους, κουφώματα, ορόφους.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Σχέδια ▸ Εξαγωγή ▸ IFC · Έργο ▸ Εισαγωγή ▸ IFC</td><td data-h="Κανόνας · πηγή" class="r">IFC4</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr><tr class="ok"><td data-h="Εργασία"><b>DXF και PDF μηχανικού</b><span class="d">Κατόψεις DXF ανά όροφο· σχέδιο μηχανικού (PDF / DXF) ως υπόβαθρο, τοίχοι από το υπόβαθρο, τοπογραφικό DXF.</span></td><td data-h="Πού στο πρόγραμμα" class="w">Σχέδια ▸ Εξαγωγή ▸ DXF · Έργο ▸ Εισαγωγή</td><td data-h="Κανόνας · πηγή" class="r">DXF · PDF</td><td data-h="Στάδιο"><span class="stg ok">Διαθέσιμο</span></td></tr></tbody></table></div><h3 class="sub">Οι κανόνες και πώς ελέγχονται</h3><div class="tablewrap"><table class="checks"><thead><tr><th>Κανονισμός</th><th>Τι καλύπτει</th><th>Πώς στηρίζεται και ελέγχεται</th></tr></thead><tbody><tr><td class="n">ΤΟΤΕΕ 20701-1 / -2</td><td>λ υλικών, U στοιχείων, υαλοπίνακες</td><td>πίνακες της ΤΟΤΕΕ μέσα στον κώδικα, με τον πίνακα γραμμένο σε κάθε τιμή</td></tr><tr><td class="n">ΚΕΝΑΚ</td><td>θερμομονωτική επάρκεια, ενεργειακό πιστοποιητικό</td><td>Ενεργειακά ▸ Θερμομονωτική επάρκεια / Ενεργειακό πιστοποιητικό· σύγκριση με πραγματική μελέτη</td></tr><tr><td class="n">EN 1992-1-1</td><td>κάμψη, τέμνουσα, βέλος, τσέρκια</td><td>Στατικά μέλους, ανά συνδυασμό</td></tr><tr><td class="n">EN 1998-1 + ΕΘΠ</td><td>σεισμός, ικανοτικός έλεγχος κόμβων</td><td>ίδιος έλεγχος σε κάθε έργο (πίνακας «Πύλη ποιότητας»)</td></tr><tr><td class="n">EN 12056-2</td><td>αποχέτευση: μονάδες εκροής, διάμετροι, κλίση</td><td>κάθε σωλήνας με την πηγή του</td></tr><tr><td class="n">ΕΛΟΤ HD 60364</td><td>κυκλώματα, πισίνα (-7-702)</td><td>κανόνες κυκλωμάτων του προγράμματος</td></tr></tbody></table></div><p class="fine">Προμελέτη: κάθε αποτέλεσμα ελέγχεται και υπογράφεται από αδειοδοτημένο μηχανικό. Πάνω από 3.800 αυτόματα τεστ τρέχουν σε κάθε αλλαγή του προγράμματος.</p><h3 class="sub" id="stadia">Σταδιακή ανάπτυξη του IKTINOS</h3><div class="tablewrap"><table class="checks stages"><thead><tr><th>Στάδιο</th><th>&nbsp;</th><th>Τι περιλαμβάνει</th></tr></thead><tbody><tr class="ok"><td class="n">01</td><td><b>Beta — σήμερα</b> <span class="stg ok">Διαθέσιμο</span></td><td>Ό,τι γράφει «Διαθέσιμο» στους πίνακες: Windows για το γραφείο, Android για το εργοτάξιο, ελληνικά και αγγλικά.</td></tr><tr class="wip"><td class="n">02</td><td><b>Δοκιμή από μηχανικούς</b> <span class="stg wip">Σε εξέλιξη</span></td><td>Μηχανικοί δουλεύουν πραγματικά έργα και συγκρίνουμε με τις μελέτες τους· ό,τι γράφει «Σε εξέλιξη».</td></tr><tr class="next"><td class="n">03</td><td><b>Επόμενα εργαλεία</b> <span class="stg next">Επόμενο στάδιο</span></td><td>Ό,τι γράφει «Επόμενο στάδιο», με τη σειρά που ζητούν οι χρήστες.</td></tr><tr class="next"><td class="n">04</td><td><b>Κυκλοφορία</b> <span class="stg next">Επόμενο στάδιο</span></td><td>Όλο το πακέτο — αρχιτεκτονικά, στατικά, Η/Μ, ενέργεια, εργοτάξιο — σε μία ανταγωνιστική τιμή.</td></tr></tbody></table></div><p class="beta-note">Το IKTINOS είναι σε έκδοση beta, υπό ανάπτυξη. Αν ενδιαφέρεστε για δοκιμή, ενημερώστε μας — φόρμα πιο κάτω.</p></div>
-    </div>
-  </section>
-  </div></div>
-
-
-<!-- THEMES:END -->
-
-  <section id="site" style="padding-top:0">
-    <div class="wrap site-grid">
-      <div style="display:grid;gap:16px">
-        <span class="label">IKTINOS SITE · Android</span>
-        <h2>Το έργο στο εργοτάξιο, στο κινητό</h2>
-        <p>Η εφαρμογή εργοταξίου του IKTINOS. Το γραφείο στέλνει το κτίριο μόνο για ανάγνωση· το κινητό δεν αλλάζει ποτέ το σχέδιο, στέλνει παρατηρήσεις.</p>
-        <div class="feat">
-          <div><b>01</b><span>Σύνδεση με το γραφείο με QR, κλειδί ανά συσκευή, μέσω του WiFi του γραφείου.</span></div>
-          <div><b>02</b><span>Κάτοψη και 3D με τα δάχτυλα, ανά όροφο.</span></div>
-          <div><b>03</b><span>Πινέζες πάνω στο μοντέλο με κείμενο, φωνή, φωτογραφία και θερμογραφία από αρχείο.</span></div>
-          <div><b>04</b><span>Οι παρατηρήσεις φτάνουν στο IKTINOS του γραφείου («Μηνύματα από το εργοτάξιο»).</span></div>
-        </div>
-      </div>
-      <div class="phones">
-        <div class="phone"><img src="img/site_1.webp" alt="IKTINOS SITE: κάτοψη" loading="lazy" width="412" height="870"></div>
-        <div class="phone"><img src="img/site_2.webp" alt="IKTINOS SITE: καρτέλα πινέζας" loading="lazy" width="412" height="870"></div>
-        <div class="phone"><img src="img/site_3.webp" alt="IKTINOS SITE: 3D" loading="lazy" width="412" height="870"></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="beta" style="padding-top:0">
-    <div class="wrap beta">
-      <div style="display:grid;gap:16px">
-        <span class="label">Πρόγραμμα δοκιμής</span>
-        <h2>Σχεδιασμένο στην Ελλάδα, για ελληνικά έργα</h2>
-        <p>Η έκδοση δοκιμής είναι η τρέχουσα έκδοση ανάπτυξης. Χρησιμοποίησέ τη μαζί με το πρόγραμμα που ήδη έχεις και έλεγξε κάθε αποτέλεσμα πριν το καταθέσεις.</p>
-        <ul><li>Περιβάλλον στα ελληνικά και στα αγγλικά.</li><li>14 δείγματα έργων, ή τα σχέδιά σου σε PDF / DXF.</li><li>Windows για το γραφείο, Android για το εργοτάξιο.</li></ul>
-      </div>
-      <form id="beta-form" novalidate>
-        <label for="f-name">Ονοματεπώνυμο<input id="f-name" autocomplete="name"></label>
-        <label for="f-mail">Email<input id="f-mail" type="email" autocomplete="email"></label>
-        <label for="f-role">Ειδικότητα<select id="f-role"><option>Αρχιτέκτων μηχανικός</option><option>Πολιτικός μηχανικός</option><option>Μηχανολόγος / ηλεκτρολόγος μηχανικός</option><option>Τεχνικό γραφείο / κατασκευαστική</option><option>Φοιτητής / ερευνητής</option></select></label>
-        <button class="btn primary" type="submit" id="f-send">Αίτημα πρόσβασης</button>
-        <p class="msg" id="f-note">Το αίτημα στέλνεται με email στο <a href="mailto:info@iktinos.eu">info@iktinos.eu</a>· πατώντας το κουμπί ανοίγει το πρόγραμμα email σου με έτοιμο μήνυμα.</p>
-        <div class="msg" id="f-msg" role="status" hidden></div>
-      </form>
-    </div>
-  </section>
-</main>
-
-<footer><div class="wrap">
-  <a class="brand" href="#top"><img src="img/mark.png" alt=""><b>IKTINOS</b></a>
-  <span><a href="mailto:info@iktinos.eu">info@iktinos.eu</a> · Εικόνες από το IKTINOS, έργα S12–S14 · ελαιώνας του βίντεο: Paxos, Wikimedia Commons, CC0.</span>
-</div></footer>
-
+.bld{margin-top:96px}.bld .hd2{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:end;margin-bottom:26px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:12px 18px;font-weight:700;font-size:.95rem;color:var(--muted);margin-bottom:-1px}
+.tabs button:hover{color:var(--ink)}.tabs button[aria-selected=true]{color:var(--accent);border-color:var(--accent)}
+.chipsel{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.chipsel button{background:none;border:1px solid var(--line);border-radius:99px;padding:7px 16px;font-size:.88rem;font-weight:600;color:var(--muted)}
+.chipsel button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pnote{margin-top:16px;font-size:.92rem;color:var(--muted);max-width:86ch}.pnote b{color:var(--ink)}
+.viewer{display:grid;grid-template-columns:1fr 190px;gap:14px;margin-top:18px}
+.stage{position:relative;background:#0a0c0b;border:1px solid var(--line);border-radius:6px;overflow:hidden;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;cursor:zoom-in;padding:0;width:100%}
+.stage img{width:100%;height:100%;object-fit:cover}.stage.doc{background:#fff}.stage.doc img{object-fit:contain}
+.stage span{position:absolute;left:0;right:0;bottom:0;padding:26px 18px 12px;background:linear-gradient(transparent,rgba(0,0,0,.72));font-size:.9rem;text-align:left;color:#fff}
+.stage.doc span{background:rgba(15,18,16,.86);padding:9px 18px}
+.rail{display:flex;flex-direction:column;gap:8px;max-height:100%;overflow:auto;aspect-ratio:auto}
+.rail button{padding:0;border:2px solid transparent;border-radius:5px;overflow:hidden;background:#fff;flex:none}
+.rail button[aria-pressed=true]{border-color:var(--accent)}.rail img{width:100%;aspect-ratio:16/10;object-fit:cover}
+dialog{border:0;padding:0;background:#fff;max-width:96vw;max-height:94vh;border-radius:6px}dialog::backdrop{background:rgba(0,0,0,.82)}
+dialog img{max-width:96vw;max-height:94vh;width:auto;height:auto}dialog form{position:absolute;top:8px;right:8px}
+dialog button{background:#111;color:#fff;border:0;border-radius:99px;width:36px;height:36px;font-size:1.1rem}
+.soon{display:inline-block;border:1px solid var(--warn);color:var(--warn);border-radius:99px;padding:4px 12px;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+.sitelist{display:grid;grid-template-columns:1fr 1fr;gap:10px 28px;margin-top:22px}.sitelist li{padding-left:18px;position:relative;font-size:.93rem;color:var(--muted)}
+.sitelist li:before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--accent)}.sitelist b{color:var(--ink);display:block}
+@media(max-width:900px){.bld .hd2,.viewer,.sitelist{grid-template-columns:1fr;gap:18px}.rail{flex-direction:row;overflow-x:auto}.rail button{width:110px}.bld{margin-top:64px}.tabs button{padding:10px 12px;font-size:.88rem}}
+.lang{margin-right:14px;font-size:.85rem;font-weight:700;text-decoration:none;letter-spacing:.08em}</style></head><body>
+<header class="hero"><div class="top"><div class="brand"><img src="img/mark.png" alt="">IKTINOS</div><span><a class="lang" href="en/">EN</a><a class="cta" href="#access">Ζητήστε πρόσβαση</a></span></div>
+<img src="img/po_hero.webp" alt="Τριώροφη πολυκατοικία σχεδιασμένη στο IKTINOS" width="1600" height="1000" class="">
+<div class="in"><span class="eyebrow">Λογισμικό μελετών κτιρίων · beta</span><h1>Από την πρώτη γραμμή ως το τελευταίο υλικό.</h1>
+<p>Το IKTINOS κρατά όλο το κτίριο σε ένα μοντέλο: αρχιτεκτονικά, Η/Μ, υλικά και επιμέτρηση. Τα κτίρια αυτής της σελίδας χτίστηκαν μέσα στο πρόγραμμα.</p>
+<a class="btn" href="#buildings">Δείτε τα κτίρια</a></div></header>
+<div class="nums"><div class="num"><b>478</b><span>εντολές στα μενού</span><small>χωρίς τις 771 επιλογές κουφωμάτων</small></div><div class="num"><b>548</b><span>αντικείμενα βιβλιοθήκης</span><small>289 μοντέλα 3D</small></div><div class="num"><b>151</b><span>υλικά τελειώματος</span><small>σε 16 κατηγορίες</small></div><div class="num"><b>6</b><span>δίκτυα Η/Μ</span><small>πάνω στην ίδια κάτοψη</small></div><div class="num"><b>60</b><span>εργασίες σε 11 θέματα</span><small>53 διαθέσιμες σήμερα</small></div><div class="num"><b>14</b><span>έτοιμα δείγματα κτιρίων</span><small>ανοίγουν μέσα στο πρόγραμμα</small></div></div>
+<section class="blk" id="buildings"><div class="wrap"><div class="hd"><span class="eyebrow">Τρία κτίρια</span><h2>Ανοίξτε κάθε κτίριο, καρτέλα προς καρτέλα.</h2>
+<p>Αρχιτεκτονικά, δίκτυα ανά είδος, πίνακες και επιμέτρηση με τιμές. Κάθε εικόνα βγήκε από το πρόγραμμα· πατήστε την για μεγέθυνση.</p></div><article class="bld" data-b><div class="hd2"><div><span class="eyebrow">Διώροφο · πέτρα · κεραμοσκεπή</span><h3>Πέτρινος ξενώνας</h3>
+<p style="color:var(--muted);margin-top:10px">Διώροφος πέτρινος ξενώνας 16 × 9 m σε ορεινό χωριό: υποδοχή με τζάκι, αίθουσα πρωινού με κουζίνα, δωμάτιο ΑμεΑ και τέσσερα δωμάτια στον όροφο, πέντε μπάνια, τετράρριχτη κεραμοσκεπή, ξύλινη πέργκολα.</p></div>
+<div class="bf"><div><b>245,64 m²</b><span>καθαρό εμβαδό</span></div><div><b>18</b><span>χώροι</span></div><div><b>63</b><span>τοίχοι</span></div><div><b>44</b><span>κουφώματα</span></div><div><b>21</b><span>κυκλώματα</span></div><div><b>246,8 m</b><span>σωλήνες θέρμανσης</span></div></div></div>
+<div class="tabs" role="tablist" aria-label="Πέτρινος ξενώνας"></div><div class="panel"></div></article><article class="bld" data-b><div class="hd2"><div><span class="eyebrow">Τρία διαμερίσματα · μπαλκόνια · φωτοβολταϊκά</span><h3>Τριώροφη πολυκατοικία</h3>
+<p style="color:var(--muted);margin-top:10px">Μικρή πολυκατοικία ελληνικής πόλης: τρία διαμερίσματα 2 υπνοδωματίων, ένα ανά όροφο, γύρω από κλιμακοστάσιο, με πλαίσιο οπλισμένου σκυροδέματος σε κανονικό κάνναβο που το προτείνει και το ελέγχει το πρόγραμμα, και έναν ηλεκτρολογικό πίνακα ανά όροφο.</p></div>
+<div class="bf"><div><b>329,22 m²</b><span>καθαρό εμβαδό</span></div><div><b>21</b><span>χώροι</span></div><div><b>51</b><span>κουφώματα</span></div><div><b>113</b><span>ηλεκτρολογικά σημεία</span></div><div><b>18</b><span>κυκλώματα θέρμανσης</span></div><div><b>100,4 m</b><span>σωλήνες ύδρευσης</span></div></div></div>
+<div class="tabs" role="tablist" aria-label="Τριώροφη πολυκατοικία"></div><div class="panel"></div></article><article class="bld" data-b><div class="hd2"><div><span class="eyebrow">Ισόγειο · γυψοσανίδα · fan coil</span><h3>Πολυϊατρείο</h3>
+<p style="color:var(--muted);margin-top:10px">Ισόγειο πολυϊατρείο 18 × 11 m με τέσσερα ιατρεία, χωρίσματα και ψευδοροφές γυψοσανίδας, fan coil με αντλία θερμότητας και δώμα με φωτοβολταϊκά.</p></div>
+<div class="bf"><div><b>180,24 m²</b><span>καθαρό εμβαδό</span></div><div><b>11</b><span>χώροι</span></div><div><b>94</b><span>σημεία Η/Μ</span></div><div><b>15</b><span>κυκλώματα</span></div><div><b>8</b><span>fan coil</span></div><div><b>11</b><span>ψευδοροφές</span></div></div></div>
+<div class="tabs" role="tablist" aria-label="Πολυϊατρείο"></div><div class="panel"></div></article></div></section>
+<section class="blk" id="themes"><div class="wrap"><div class="hd"><span class="eyebrow">60 εργασίες · 11 θέματα</span><h2>Τι κάνει σήμερα, θέμα προς θέμα.</h2>
+<p>Ανοίξτε ένα θέμα για να δείτε τις εργασίες του και ποιες δουλεύουν ήδη.</p></div><div class="tgrid"><details open><summary><img src="img/xe_wallprops.webp" alt="Ιδιότητες τοίχου δίπλα στην κάτοψη" width="1600" height="1000" loading=lazy class="">
+<div><i>8 εργασίες</i><b>Τοίχοι, όροφος, στέγη</b><span>Ένα σπίτι από το μηδέν, με τη σειρά της οικοδομής</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>Νέα σύνθεση τοίχου</b><p>Πέτρα εμφανής έξω, σοβάς μόνο μέσα· με ή χωρίς σοβά, με ή χωρίς θερμομόνωση — το πάχος του τοίχου αλλάζει μαζί.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Τύπος για έξω, τύπος για μέσα</b><p>Ο τύπος διαλέγεται πριν· περίγραμμα με συνεχόμενα κλικ, εσωτερικοί τούβλο 13 cm χωρίς να ξαναλλάξεις.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Κουφώματα</b><p>Εξώπορτα, εσωτερικές πόρτες, παράθυρα με κλικ πάνω στον τοίχο· υλικό κουφώματος και υαλοπίνακας σε υπομενού.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Βοηθός ▸ Ολοκλήρωση με πλάκα</b><p>Πλάκα, δάπεδα, οροφές, δώμα με μία εντολή και μία αναίρεση. Επιλέγετε εσείς, ο Βοηθός βοηθά· η σύνδεση με AI δεν είναι υποχρεωτική.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Ο όροφος ανεβαίνει μόνος του</b><p>Οι εξωτερικοί τοίχοι ανεβαίνουν· δύο δωμάτια, μπαλκόνι, πέργκολα ξύλινη. Η στέγη ανεβαίνει στην κορυφή του νέου ορόφου.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Σκάλα με «φάντασμα»</b><p>Η σκάλα ακολουθεί τον κέρσορα πριν τοποθετηθεί: τύπος, ρίχτια, ύψος φαίνονται πριν το κλικ.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Κεραμοσκεπή και 3D</b><p>Δεύτερη Ολοκλήρωση με κεραμοσκεπή· ξυλεία και μονώσεις στέγης από τις Ιδιότητες.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Θόλοι και γεωδαιτικός σκελετός</b><p>Θόλος με κλικ στο κέντρο ή πάνω σε άλλους θόλους· σκελετός V1–V8 από τις Ιδιότητες του θόλου, κέλυφος από γυαλί.</p></div><em>διαθέσιμο</em></li></ul></details><details><summary><img src="img/structure/plan.webp" alt="Ξυλότυπος ορόφου από το μοντέλο (προσωρινή εικόνα)" width="1600" height="1000" loading=lazy class="">
+<div><i>8 εργασίες</i><b>Στατικά</b><span>Τι κάνει μόνο του, τι αλλάζει ο μηχανικός</span></div></summary>
+<p class="note">Ο στατικός πυρήνας κάνει χωρική ανάλυση και διαστασιολόγηση οπλισμένου σκυροδέματος, αλλά είναι ακόμη σε έλεγχο και το ίδιο το πρόγραμμα ονομάζει το αποτέλεσμα «ενδεικτική στατική». Δεν αντικαθιστά τη μελέτη του μηχανικού· οι εικόνες αυτής της ενότητας θα αλλάξουν.</p><ul class="tasks"><li class="s-check"><div><b>Υπολογισμός φέροντα</b><p>Κολόνες, δοκάρια, βάσεις από τους τοίχους, με μία εντολή.</p></div><em>σε έλεγχο</em></li><li class="s-check"><div><b>Στατικά μέλους</b><p>N, V, M ανά συνδυασμό· μπάρες εκμετάλλευσης σε κάμψη, τέμνουσα, βέλος, λυγηρότητα.</p></div><em>σε έλεγχο</em></li><li class="s-check"><div><b>Οπλισμός και τσέρκια</b><p>Ράβδοι ανά πλευρά, πυκνότητα στην κρίσιμη περιοχή· περιμετρικό, διπλό, «Η», ρόμβος — τα σκέλη μετρούν στη διάτμηση.</p></div><em>σε έλεγχο</em></li><li class="s-check"><div><b>Αλλαγή διατομής και οπλισμού</b><p>Ο μηχανικός αλλάζει μεγέθη και ράβδους· ο έλεγχος ξανατρέχει αμέσως, «Εφαρμογή» με μία αναίρεση.</p></div><em>σε έλεγχο</em></li><li class="s-check"><div><b>Κόμβοι και ξυλότυπος</b><p>Ικανοτικός έλεγχος κόμβων ΣMRc ≥ 1,30·ΣMRb, και στην κορυφή· φύλλο ξυλοτύπου σε PDF.</p></div><em>σε έλεγχο</em></li><li class="s-inprogress"><div><b>Πρόσθετος οπλισμός με υπολογισμό</b><p>Κολόνα: ράβδοι επιπλέον· δοκός: πάνω στη στήριξη, κάτω στο άνοιγμα, με μήκος.</p></div><em>σε εξέλιξη</em></li><li class="s-next"><div><b>Κόμβοι και ανάλυση φορτίων στο ίδιο παράθυρο</b><p>Ως υπομενού του «Στατικά μέλους».</p></div><em>επόμενο</em></li><li class="s-next"><div><b>Λοξός άξονας</b><p>Κολόνα στραμμένη κατά θ, τοπικοί άξονες u / v, δοκοί υπό γωνία· η ανάλυση ήδη διαβάζει τη στροφή.</p></div><em>επόμενο</em></li></ul></details><details><summary><img src="img/xe_plumb.webp" alt="Ύδρευση ορόφου, ξενώνας" width="1600" height="1000" loading=lazy class="">
+<div><i>6 εργασίες</i><b>Υδραυλικά</b><span>Ύδρευση και αποχέτευση πάνω στην κάτοψη</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>Υδραυλικά σημεία</b><p>Λεκάνη, νιπτήρας, ντουζιέρα, μπανιέρα, νεροχύτης, πλυντήρια, θερμοσίφωνας ηλεκτρικός ή ηλιακός.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Ύδρευση σε ένα δίκτυο</b><p>Κρύο και ζεστό διαδρομολογούνται μαζί, ανά όροφο, από τις θέσεις των σημείων.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Αποχέτευση με κλίση</b><p>Κλάδοι Φ40 / 50 / 100 με κλίση 2 % προς τη στήλη· στήλη Φ100 ως 4 l/s, αλλιώς Φ125· σιφώνι, φρεάτιο.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Συγκρούσεις και χιτώνια</b><p>Κλικ σε γραμμή = η κάτοψη με ζουμ και κόκκινο σημάδι εκεί που είναι.</p></div><em>διαθέσιμο</em></li><li class="s-next"><div><b>Πρόταση λύσης ανά σύγκρουση</b><p>Για κάθε είδος σύγκρουσης, η λύση που προτείνεται.</p></div><em>επόμενο</em></li><li class="s-next"><div><b>Επεξήγηση ανά σύνδεση</b><p>Διάμετρος, κλίση και λόγος για κάθε σύνδεση του δικτύου.</p></div><em>επόμενο</em></li></ul></details><details><summary><img src="img/ia_single_line.webp" alt="Μονογραμμικό σχέδιο πίνακα" width="1600" height="1000" loading=lazy class="">
+<div><i>6 εργασίες</i><b>Ηλεκτρολογικά</b><span>Σημεία, κυκλώματα, πίνακες, παροχές</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>Σημεία και κυκλώματα</b><p>Πρίζες, διακόπτες, ροοστάτες, διακόπτης μοτέρ· επαναρίθμηση κυκλωμάτων.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Πίνακες ανά όροφο</b><p>Ηλεκτρικός πίνακας, υποπίνακες ορόφων αυτόματα, χάρτης σωληνώσεων.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Παροχές εξοπλισμού</b><p>Λέβητας, αντλία θερμότητας, μηχανοστάσιο πισίνας.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Ασθενή</b><p>RJ45, TV / SAT, Wi-Fi οροφής, rack.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Σύστημα ελέγχου KNX</b><p>Επιλογή του πελάτη, προεπιλογή συμβατικό On/Off· με KNX οι διακόπτες γίνονται μπουτόν στο bus, φωτιστικά DALI-2 σε gateway.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Ανάλυση και κόστος</b><p>Σχέδιο και κόστος των ηλεκτρολογικών.</p></div><em>διαθέσιμο</em></li></ul></details><details><summary><img src="img/ia_night.webp" alt="Το πολυϊατρείο με τα φώτα αναμμένα" width="1600" height="1000" loading=lazy class="">
+<div><i>4 εργασίες</i><b>Φωτισμός</b><span>Ένταση και κατεύθυνση, ρυθμισμένα στο κτίριο</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>Φωτιστικά</b><p>Οροφής, χωνευτό, σποτ, απλίκα, wall washer, κρυφός με ταινία LED.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Ένταση και χρώμα</b><p>Φωτεινή ροή (lm), θερμοκρασία (K), δέσμη, ροοστάτης.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Κατεύθυνση σποτ</b><p>Κλίση και αζιμούθιο από το παράθυρο φωτισμού, όχι από το φωτιστικό· λίστα κατευθύνσεων για αντιγραφή.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Φως ανά χώρο</b><p>Ρύθμιση των φώτων του έργου ανά χώρο, στο 3D.</p></div><em>διαθέσιμο</em></li></ul></details><details><summary><img src="img/ia_heating.webp" alt="Fan coil και αντλία θερμότητας" width="1600" height="1000" loading=lazy class="">
+<div><i>9 εργασίες</i><b>Θέρμανση</b><span>Ενδοδαπέδια, σώματα ή fan coil</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>Επιλογή συστήματος</b><p>Ενδοδαπέδια, καλοριφέρ ή fan coil· πηγή: λέβητας ή αντλία θερμότητας.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Σε κάθε χώρο, αυτόματα</b><p>Σώματα ή fan coil σε κάθε χώρο· το fan coil και στην Ψύξη.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Ενδοδαπέδια</b><p>Βήμα βρόχων, συλλέκτες, βρόχοι ανά χώρο· μήκη από τη γεωμετρία.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Διανομή</b><p>Δισωλήνιο με κλάδους ή συλλέκτες ανά όροφο.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Θερμοκρασίες και ενδεικτική ισχύς</b><p>Θερμοκρασίες σχεδιασμού ανά έργο, ενδεικτική ισχύς.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Τζάκι — επιμέρους</b><p>Αερόθερμο ή νερού· τα στοιχεία από το φύλλο του κατασκευαστή, τα επιμέρους και τι λείπει· απαιτούμενη ισχύς από θερμομόνωση και όγκο, με προειδοποίηση αν δεν φτάνει.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Καμινάδα</b><p>Όδευση ανά όροφο έως 1,00 m πάνω από τη στέγη, περάσματα πλακών, επικάλυψη ανά τμήμα· κάτοψη και 3D, έλεγχος με κολόνες / δοκούς, επιμέτρηση και λίστα υλικών.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Μηχανοστάσιο</b><p>Παροχή και μανομετρικό από το δίκτυο (συλλέκτες, κρίσιμο κύκλωμα) και έλεγχος κυκλοφορητή.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Ήλιος και άνεμος</b><p>Ώρες ηλιασμού και σκίαση ανά κούφωμα, άνεμος της περιοχής, μπαλκόνια.</p></div><em>διαθέσιμο</em></li></ul></details><details><summary><img src="img/pg_studio3d.webp" alt="Κουζίνα με χερσόνησο στο Στούντιο" width="1600" height="1000" loading=lazy class="">
+<div><i>5 εργασίες</i><b>Στούντιο κουζίνας</b><span>Οι επιλογές αλλάζουν, οι Ιδιότητες δίπλα</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>Ξεχωριστό 3D Στούντιο</b><p>Διαλέγεις χώρο στην κάτοψη· το έργο δεν αλλάζει μέχρι την «Εφαρμογή».</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Επιλογές με εικόνες</b><p>Πορτάκια, χρώματα, πάγκος, μηχανισμοί, πλακάκι πίσω από τον πάγκο.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Νησίδα και παράθυρα</b><p>Η κουζίνα ακολουθεί τα παράθυρα του χώρου· νησίδα με σκαμπό· εφαρμογή με μία αναίρεση.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Στούντιο μπάνιου</b><p>Η ίδια ροή για το μπάνιο.</p></div><em>διαθέσιμο</em></li><li class="s-next"><div><b>Η κουζίνα ως ομάδα</b><p>Μετά την «Εφαρμογή» μετακινείται ολόκληρη· «Διάλυση» για να δουλέψεις κάθε κομμάτι — και για έπιπλα.</p></div><em>επόμενο</em></li></ul></details><details><summary><img src="img/pg_materials.webp" alt="Βιβλιοθήκη υλικών" width="1600" height="1000" loading=lazy class="">
+<div><i>5 εργασίες</i><b>Υλικά</b><span>Υλικό από φωτογραφία, αρμοί, τρόπος τοποθέτησης</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>Βιβλιοθήκη υλικών</b><p>Μικρό παράθυρο δίπλα στο 3D: κατηγορίες, αναζήτηση, σε όλο τον τοίχο ή σε μία πλευρά.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Υλικό από φωτογραφία</b><p>Πέτρα, ξύλο, πλακάκι από JPG / PNG με πραγματικό πλάτος και ύψος· ταξιδεύει μέσα στο έργο.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Αρμοί</b><p>Πάχος αρμού σε mm και χρώμα αρμού, μέγεθος πλακιδίου.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Τρόπος τοποθέτησης</b><p>Σε κάνναβο, μισό (τούβλο), ένα τρίτο (σανίδες)· φορά 0° / 90°· αργολιθοδομή, λαξευτή, πολυγωνική, πλακοειδής πέτρα.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Ξύλο</b><p>Σανίδες με νερά ξύλου ή συνεχή νερά (επένδυση μελαμίνης).</p></div><em>διαθέσιμο</em></li></ul></details><details><summary><img src="img/xe_doll0.webp" alt="Το ισόγειο όπως θα χτιστεί" width="1600" height="1000" loading=lazy class="">
+<div><i>4 εργασίες</i><b>Εργολάβος και ανακαίνιση</b><span>Κάτοψη και 3D μαζί, μονώσεις, υπάρχον και νέο</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>2D + 3D μαζί</b><p>Ένα κουμπί δίπλα στα 2D / 3D: η αλλαγή στην κάτοψη φαίνεται αμέσως στο κτίριο.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Μονώσεις ανά επιφάνεια</b><p>Θερμομόνωση και στεγάνωση ανά κατηγορία, πάχος, m² από το σχέδιο.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Ανακαίνιση: υφιστάμενα · καθαίρεση · νέα</b><p>Κάθε στοιχείο έχει φάση· τα υφιστάμενα δεν πιάνονται για μετακίνηση.</p></div><em>διαθέσιμο</em></li><li class="s-inprogress"><div><b>Τσιμεντοκονία στις Μονώσεις</b><p>Γραμμή μόνο για ανάγνωση· η μέτρηση μένει στα Υλικά &amp; εργασίες.</p></div><em>σε εξέλιξη</em></li></ul></details><details><summary><img src="img/pg_takeoff.webp" alt="Επιμέτρηση εργασιών" width="1600" height="1000" loading=lazy class="">
+<div><i>3 εργασίες</i><b>Πίνακες υλικών ανά εργασία</b><span>Εργασίες, υλικά, ποσά και σύνολο από το ίδιο σχέδιο</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>Επιμέτρηση εργασιών</b><p>Ανά χώρο, από το σχέδιο.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Υλικά ανά επάγγελμα</b><p>Για παραγγελία και προσφορά· λίστα υλικών με τιμές σε Excel.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>Τιμές και προσφορά</b><p>Τιμή ανά μονάδα που δίνει ο χρήστης, σύνολο, PDF με κατόψεις και προσφορά.</p></div><em>διαθέσιμο</em></li></ul></details><details><summary><img src="img/pg_window.webp" alt="Όλο το παράθυρο του προγράμματος" width="1600" height="1000" loading=lazy class="">
+<div><i>2 εργασίες</i><b>Τι είναι το IKTINOS</b><span>Ένα μοντέλο για όλο το κτίριο — σε έκδοση beta</span></div></summary>
+<ul class="tasks"><li class="s-available"><div><b>Ανταλλαγή IFC</b><p>Εξαγωγή IFC για μηχανικούς (BIM)· εισαγωγή IFC με τοίχους, κουφώματα, ορόφους.</p></div><em>διαθέσιμο</em></li><li class="s-available"><div><b>DXF και PDF μηχανικού</b><p>Κατόψεις DXF ανά όροφο· σχέδιο μηχανικού (PDF / DXF) ως υπόβαθρο, τοίχοι από το υπόβαθρο, τοπογραφικό DXF.</p></div><em>διαθέσιμο</em></li></ul></details></div></div></section>
+<section class="blk" id="library"><div class="wrap"><div class="lib"><div><span class="eyebrow">Βιβλιοθήκη</span><h2 style="font-family:var(--serif);font-weight:400;font-size:2.6rem;line-height:1.1;margin:10px 0">548 αντικείμενα και 151 υλικά.</h2>
+<p style="color:var(--muted)">Η κουζίνα στήνεται στο Στούντιο και μπαίνει στο έργο μόνο όταν πατήσετε «Εφαρμογή».</p><ul class="chips"><li>Κουζίνα<b>67</b></li><li>Έπιπλα<b>140</b></li><li>Μπάνιο<b>28</b></li><li>Εξωτερικοί χώροι<b>47</b></li><li>Φωτιστικά<b>39</b></li><li>Ηλεκτρολογικά<b>22</b></li><li>Υδραυλικά<b>10</b></li><li>Εξαερισμοί<b>3</b></li><li>Κουφώματα<b>41</b></li><li>Υλικά<b>151</b></li></ul></div><figure class=""><img src="img/pg_studio3d.webp" alt="Στούντιο κουζίνας: χερσόνησος στο 3D" width="1600" height="1000" loading=lazy class=""><figcaption>Στούντιο κουζίνας: χερσόνησος στο 3D</figcaption></figure></div></div></section>
+<section id="rules" class="rules"><div class="wrap">
+<h2>Κάθε κανόνας υπολογισμού γράφει από πού προέρχεται</h2>
+<p>Το μητρώο του προγράμματος έχει 245 κανόνες. Δίπλα σε καθέναν φαίνεται αν είναι
+επαληθευμένος στο κείμενο του κανονισμού, προεπιλογή σχεδιασμού ή αν περιμένει έλεγχο μηχανικού.</p>
+<ul class="grades"><li><b>74</b><span>προς έλεγχο μηχανικού</span></li><li><b>62</b><span>σε διαδικασία τεκμηρίωσης</span></li><li><b>53</b><span>προεπιλογή σχεδιασμού</span></li><li><b>47</b><span>επαληθευμένο σε κείμενο κανονισμού</span></li><li><b>9</b><span>φύλλο κατασκευαστή</span></li></ul>
+<p class="fine">Ανταλλαγή αρχείων: εξαγωγή IFC4 · DXF ανά όροφο · PDF · φύλλα A4–A0 · Excel · CSV · STL · Εικόνα 3D. Εισαγωγή PDF / DXF ως υπόβαθρο · Σύνολο σχεδίων PDF · IFC · Τοπογραφικό DXF · glTF / GLB / OBJ.</p>
+</div></section><section id="site" class="siteapp"><div class="wrap">
+<div><span class="soon">Υπό ανάπτυξη</span><h2>IKTINOS SITE: το έργο στο εργοτάξιο</h2>
+<p>Εφαρμογή για κινητό και tablet. Το κτίριο φτάνει από το γραφείο μόνο για ανάγνωση και το εργοτάξιο στέλνει πίσω
+παρατηρήσεις· το σχέδιο δεν αλλάζει ποτέ από το κινητό.</p>
+<ul class="sitelist">
+<li><b>Κάτοψη και 3D στο χέρι</b>Μετακίνηση και ζουμ με τα δάχτυλα, όροφο προς όροφο.</li>
+<li><b>Πινέζα σε σημείο</b>Κείμενο, φωνή, φωτογραφία ή θερμογραφία δεμένα στο ίδιο σημείο του σχεδίου.</li>
+<li><b>Ιστορικό</b>Όλες οι παρατηρήσεις με τη σειρά, με συντεταγμένες του σχεδίου.</li>
+<li><b>Χωρίς σύνδεση</b>Δουλεύει εκτός δικτύου και συγχρονίζει με το γραφείο όταν βρει.</li>
+</ul></div>
+<div class="phones"><img src="img/site_1.webp" alt="IKTINOS SITE, οθόνη 1" loading="lazy"><img src="img/site_2.webp" alt="IKTINOS SITE, οθόνη 2" loading="lazy"><img src="img/site_3.webp" alt="IKTINOS SITE, οθόνη 3" loading="lazy"></div>
+</div></section><section id="access" class="access"><div class="wrap">
+<h2>Ζητήστε πρόσβαση στη δοκιμαστική έκδοση</h2>
+<p>Το IKTINOS είναι σε έκδοση beta για Windows. Γράψτε μας ποιος είστε και τι μελετάτε·
+απαντάμε με οδηγίες εγκατάστασης.</p>
+<a class="btn" href="mailto:info@iktinos.eu?subject=IKTINOS%20beta">Στείλτε μήνυμα</a>
+<p class="mail">ή γράψτε στο <strong>info@iktinos.eu</strong></p></div></section>
+<footer>IKTINOS · Άγιος Νικόλαος, Ελούντα · info@iktinos.eu · Δοκιμαστική έκδοση: οι υπολογισμοί ελέγχονται από τον μηχανικό του έργου.</footer>
+<dialog id="zoom"><form method="dialog"><button aria-label="Κλείσιμο">✕</button></form><img alt=""></dialog>
 <script>
-(function(){
-  // Opening film at half speed, played once and held on its last frame, the IKTINOS start page (owner 22/11: «στο μισό»; «μετά που εμφανίζει την αρχική ξαναπαίζει»).
-  var ov=document.getElementById("opener-video");
-  if(ov){var slow=function(){ov.defaultPlaybackRate=0.5;ov.playbackRate=0.5;};slow();ov.addEventListener("loadedmetadata",slow);ov.addEventListener("play",slow);}
-  var P={
-    villa:{views:[["3D","img/villa.webp","Βιοκλιματική βίλα · 3D"],["Κάτοψη","img/villa_plan.webp","Κάτοψη ισογείου"],["Η/Μ","img/villa_mep.webp","Η/Μ στο 3D"]],
-      insp:[["14 × 10 m","Διαστάσεις"],["2 + δώμα","Όροφοι"],["πέτρα / σοβάς","Όψεις"],["8 + 1","Φ/Β πάνελ + θερμοσίφωνας"],["σκάλα U, 19 ρίχτια","Κυκλοφορία"],["1,33","ελάχ. ΣMRc/ΣMRb","ok"]]},
-    dome:{views:[["3D","img/dome.webp","Κέντρο με θόλο · 3D"],["Θόλος","img/geodesic.webp","Γεωδαιτικός σκελετός V4"]],
-      insp:[["Ø12 × 6,20 m","Θόλος"],["V4 · 12 cm","Σκελετός"],["16 × 9 m","Πτέρυγα"],["12","Φ/Β πάνελ"],["πέτρα / μπετό","Όψεις"],["1,30","ελάχ. ΣMRc/ΣMRb","ok"]]},
-    off:{views:[["3D","img/offices.webp","Γραφεία · 3D"],["Φέρων","img/frame.webp","Φέρων οργανισμός"],["Ξυλότυπος","img/formwork.webp","Ξυλότυπος ισογείου"]],
-      insp:[["18 × 12 m","Διαστάσεις"],["2","Όροφοι"],["18","Θέσεις εργασίας"],["2 πέργκολες","Κινητές περσίδες"],["EN 1998-1","Σεισμός"],["1,31","ελάχ. ΣMRc/ΣMRb","ok"]]}
-  };
-  var img=document.getElementById("vp-img"),cap=document.getElementById("vp-cap"),views=document.getElementById("views"),insp=document.getElementById("insp");
-  function view(p,i){var v=P[p].views[i];img.src=v[1];img.alt=v[2];cap.textContent=v[2];
-    Array.prototype.forEach.call(views.children,function(b,j){b.setAttribute("aria-pressed",String(i===j))});}
-  function project(p){
-    document.querySelectorAll(".tabs button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.p===p))});
-    views.innerHTML="";P[p].views.forEach(function(v,i){var b=document.createElement("button");b.type="button";b.id="v-"+p+"-"+i;b.textContent=v[0];b.addEventListener("click",function(){view(p,i)});views.appendChild(b);});
-    insp.innerHTML="";P[p].insp.forEach(function(r){var d=document.createElement("div");d.innerHTML='<span class="v'+(r[2]?" ok":"")+'"></span><span class="k"></span>';d.firstChild.textContent=r[0];d.lastChild.textContent=r[1];insp.appendChild(d);});
-    view(p,0);
-  }
-  document.querySelectorAll(".tabs button").forEach(function(b){b.addEventListener("click",function(){project(b.dataset.p)})});
-  project("villa");
-  var T={"subj": "Αίτημα πρόσβασης δοκιμής IKTINOS", "L": ["Ονοματεπώνυμο", "Email", "Ειδικότητα"], "need": "Συμπλήρωσε όνομα και έγκυρο email.", "sent": "Άνοιξε το πρόγραμμα email σου με έτοιμο μήνυμα· πάτα «Αποστολή» εκεί. Αν δεν άνοιξε, γράψε μας στο <a href=\"mailto:info@iktinos.eu\">info@iktinos.eu</a>."};
-  document.getElementById("beta-form").addEventListener("submit",function(e){e.preventDefault();
-    var n=document.getElementById("f-name").value.trim(),m=document.getElementById("f-mail").value.trim(),r=document.getElementById("f-role").value,o=document.getElementById("f-msg");
-    o.hidden=false;if(!n||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){o.textContent=T.need;return;}
-    var body=T.L[0]+": "+n+"\n"+T.L[1]+": "+m+"\n"+T.L[2]+": "+r+"\n";
-    location.href="mailto:info@iktinos.eu?subject="+encodeURIComponent(T.subj)+"&body="+encodeURIComponent(body);
-    o.innerHTML=T.sent;});
-})();
-</script>
-<script>
-(function(){
-// Θέματα (25/11): γραμμή πίνακα = εργασία· κλικ = άλμα στο βίντεο ή αλλαγή εικόνας· οι καρτέλες στο πλάι δείχνουν πού είσαι.
-document.querySelectorAll("section.theme").forEach(function(sec){
- var v=sec.querySelector("video"),img=sec.querySelector("img[data-swap]"),rows=[].slice.call(sec.querySelectorAll(".ttab tbody tr"));
- function on(tr){rows.forEach(function(x){x.classList.toggle("on",x===tr)});}
- rows.forEach(function(tr){var b=tr.querySelector("button");if(!b)return;b.addEventListener("click",function(){on(tr);
-  if(v&&tr.dataset.t!==undefined){v.currentTime=+tr.dataset.t;v.play();var r=v.getBoundingClientRect();if(r.top<60||r.bottom>innerHeight)v.scrollIntoView({behavior:"smooth",block:"center"});}
-  if(img&&tr.dataset.img){img.src=tr.dataset.img;}});});
- if(v)v.addEventListener("timeupdate",function(){var cur=null;rows.forEach(function(tr){var t=tr.dataset.t;if(t!==undefined&&v.currentTime>=+t-0.2)cur=tr;});if(cur&&!cur.classList.contains("on"))on(cur);});
-});
-var cards={};document.querySelectorAll(".side a").forEach(function(a){cards[a.dataset.for]=a;});
-if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){var id=en.target.id;
- Object.keys(cards).forEach(function(k){cards[k].setAttribute("aria-current",String(k===id));});
- var a=cards[id];if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth){a.parentNode.scrollLeft=a.offsetLeft-16;}}});},{rootMargin:"-35% 0px -60% 0px"});
- document.querySelectorAll("section.theme").forEach(function(s){io.observe(s);});}
-})();
-</script>
-</body>
-</html>
+const B=[{"tabs": [{"l": "Αρχιτεκτονικά", "g": [{"l": "", "n": "", "items": [{"i": "xe_hero", "c": "Η νότια όψη με την πέργκολα", "k": ""}, {"i": "xe_hero2", "c": "Από τον δρόμο", "k": ""}, {"i": "xe_doll0", "c": "Το ισόγειο ανοιχτό", "k": ""}, {"i": "xe_doll1", "c": "Ο όροφος ανοιχτός", "k": ""}, {"i": "xe_plan", "c": "Κάτοψη ισογείου", "k": ""}, {"i": "xe_plan1", "c": "Κάτοψη ορόφου", "k": ""}, {"i": "xe_wallprops", "c": "Ιδιότητες τοίχου δίπλα στην κάτοψη", "k": ""}]}]}, {"l": "Η/Μ ανά είδος", "g": [{"l": "Ηλεκτρολογικά", "n": "84 σημεία · 21 κυκλώματα · 576,1 m καλώδιο", "items": [{"i": "xe_electrical_3d", "c": "Ηλεκτρολογικά στο 3D, χωρίς τοίχους", "k": ""}, {"i": "xe_electrical_isogeio", "c": "Ηλεκτρολογικά: κάτοψη, ισόγειο", "k": ""}, {"i": "xe_electrical_orofos", "c": "Ηλεκτρολογικά: κάτοψη, όροφος", "k": ""}, {"i": "xe_b_front", "c": "Πρόσοψη πίνακα", "k": "doc"}, {"i": "xe_b_line", "c": "Μονογραμμικό: πίνακας και υποπίνακες", "k": "doc"}, {"i": "xe_b_circ", "c": "Κυκλώματα: ασφάλεια, διατομή, μήκος", "k": "doc"}]}, {"l": "Ύδρευση", "n": "Κρύο 58,4 m · ζεστό 47,0 m", "items": [{"i": "xe_plumbing_3d", "c": "Ύδρευση στο 3D, χωρίς τοίχους", "k": ""}, {"i": "xe_plumbing_isogeio", "c": "Ύδρευση: κάτοψη, ισόγειο", "k": ""}, {"i": "xe_plumbing_orofos", "c": "Ύδρευση: κάτοψη, όροφος", "k": ""}, {"i": "xe_b_plumb0", "c": "Δίκτυο: διάμετρος, μήκος και από → προς για κάθε τμήμα", "k": "doc"}, {"i": "xe_b_plumb1", "c": "Ποσότητες ανά υλικό", "k": "doc"}]}, {"l": "Αποχέτευση", "n": "", "items": [{"i": "xe_drainage_3d", "c": "Αποχέτευση στο 3D, χωρίς τοίχους", "k": ""}, {"i": "xe_drainage_isogeio", "c": "Αποχέτευση: κάτοψη, ισόγειο", "k": ""}, {"i": "xe_drainage_orofos", "c": "Αποχέτευση: κάτοψη, όροφος", "k": ""}]}, {"l": "Θέρμανση", "n": "16 σώματα · 246,8 m σωλήνα", "items": [{"i": "xe_heating_3d", "c": "Θέρμανση στο 3D, χωρίς τοίχους", "k": ""}, {"i": "xe_heating_isogeio", "c": "Θέρμανση: κάτοψη, ισόγειο", "k": ""}, {"i": "xe_heating_orofos", "c": "Θέρμανση: κάτοψη, όροφος", "k": ""}, {"i": "xe_b_hyd", "c": "Υδραυλικός υπολογισμός: μήκος, παροχή, ταχύτητα και Δp ανά κύκλωμα", "k": "doc"}]}, {"l": "Εξαερισμός", "n": "", "items": [{"i": "xe_ventilation_3d", "c": "Εξαερισμός στο 3D, χωρίς τοίχους", "k": ""}, {"i": "xe_ventilation_isogeio", "c": "Εξαερισμός: κάτοψη, ισόγειο", "k": ""}, {"i": "xe_ventilation_orofos", "c": "Εξαερισμός: κάτοψη, όροφος", "k": ""}]}]}, {"l": "Μηχανοστάσιο", "g": [{"l": "", "n": "Το παράθυρο «Μηχανοστάσιο» γράφει τι ζητά το δίκτυο θέρμανσης και ελέγχει αν ο εξοπλισμός το καλύπτει. Η ισχύς της πηγής, ο κυκλοφορητής και το δοχείο της εικόνας έχουν τιμές παραδείγματος: το πρόγραμμα δεν διαλέγει προϊόν, ο μηχανολόγος δίνει τα στοιχεία από το φύλλο του κατασκευαστή.", "items": [{"i": "xe_plant1", "c": "Κυκλοφορητής: παροχή και μανομετρικό, βήμα προς βήμα", "k": "doc"}, {"i": "xe_plant0", "c": "Πηγή: θερμικές απώλειες", "k": "doc"}, {"i": "xe_plant2", "c": "Δοχείο διαστολής: όγκος", "k": "doc"}, {"i": "xe_b_hyd", "c": "Υδραυλικός υπολογισμός θέρμανσης ανά κύκλωμα", "k": "doc"}]}]}, {"l": "Επιμέτρηση και τιμές", "g": [{"l": "", "n": "Οι ποσότητες βγαίνουν από το μοντέλο. Οι τιμές της εικόνας είναι τιμές παραδείγματος: το πρόγραμμα δεν έχει δικό του τιμοκατάλογο, ο επαγγελματίας βάζει τις δικές του και το σύνολο, το περιθώριο και ο ΦΠΑ υπολογίζονται.", "items": [{"i": "xe_priced_total", "c": "Σύνολα ανά ενότητα, περιθώριο, ΦΠΑ", "k": "doc"}, {"i": "xe_priced", "c": "Εργασίες με ποσότητα, τιμή μονάδας και σύνολο", "k": "doc"}]}]}]}, {"tabs": [{"l": "Αρχιτεκτονικά", "g": [{"l": "", "n": "", "items": [{"i": "po_hero", "c": "Η πρόσοψη με τα μπαλκόνια", "k": ""}, {"i": "po_hero2", "c": "Η γωνία του κτιρίου", "k": ""}, {"i": "po_north", "c": "Η είσοδος από τον δρόμο", "k": ""}, {"i": "po_doll", "c": "Ένα διαμέρισμα ανοιχτό από πάνω", "k": ""}, {"i": "po_plan", "c": "Κάτοψη 1ου ορόφου", "k": ""}]}]}, {"l": "Η/Μ ανά είδος", "g": [{"l": "Ηλεκτρολογικά", "n": "113 σημεία σε τρεις ορόφους", "items": [{"i": "po_electrical_3d", "c": "Ηλεκτρολογικά στο 3D, χωρίς τοίχους", "k": ""}, {"i": "po_electrical_Floor_1", "c": "Ηλεκτρολογικά: κάτοψη, 1ος όροφος", "k": ""}, {"i": "po_electrical_Ground", "c": "Ηλεκτρολογικά: κάτοψη, ισόγειο", "k": ""}, {"i": "po_b_front", "c": "Πρόσοψη πίνακα", "k": "doc"}, {"i": "po_b_line", "c": "Μονογραμμικό: πίνακας και υποπίνακες", "k": "doc"}, {"i": "po_b_circ", "c": "Κυκλώματα: ασφάλεια, διατομή, μήκος", "k": "doc"}]}, {"l": "Ύδρευση", "n": "Κρύο 59,5 m · ζεστό 40,9 m", "items": [{"i": "po_plumbing_3d", "c": "Ύδρευση στο 3D, χωρίς τοίχους", "k": ""}, {"i": "po_plumbing_Floor_1", "c": "Ύδρευση: κάτοψη, 1ος όροφος", "k": ""}, {"i": "po_plumbing_Ground", "c": "Ύδρευση: κάτοψη, ισόγειο", "k": ""}, {"i": "po_b_plumb0", "c": "Δίκτυο: διάμετρος, μήκος και από → προς για κάθε τμήμα", "k": "doc"}, {"i": "po_b_plumb1", "c": "Ποσότητες ανά υλικό", "k": "doc"}]}, {"l": "Αποχέτευση", "n": "", "items": [{"i": "po_drainage_3d", "c": "Αποχέτευση στο 3D, χωρίς τοίχους", "k": ""}, {"i": "po_drainage_Floor_1", "c": "Αποχέτευση: κάτοψη, 1ος όροφος", "k": ""}, {"i": "po_drainage_Ground", "c": "Αποχέτευση: κάτοψη, ισόγειο", "k": ""}]}, {"l": "Θέρμανση", "n": "18 σώματα · 18 κυκλώματα", "items": [{"i": "po_heating_3d", "c": "Θέρμανση στο 3D, χωρίς τοίχους", "k": ""}, {"i": "po_heating_Floor_1", "c": "Θέρμανση: κάτοψη, 1ος όροφος", "k": ""}, {"i": "po_heating_Ground", "c": "Θέρμανση: κάτοψη, ισόγειο", "k": ""}, {"i": "po_b_hyd", "c": "Υδραυλικός υπολογισμός: μήκος, παροχή, ταχύτητα και Δp ανά κύκλωμα", "k": "doc"}]}, {"l": "Εξαερισμός", "n": "", "items": [{"i": "po_ventilation_3d", "c": "Εξαερισμός στο 3D, χωρίς τοίχους", "k": ""}]}]}, {"l": "Στατικά: πίνακες", "g": [{"l": "", "n": "Οι πίνακες είναι η έξοδος του προγράμματος για αυτό το κτίριο («προμελέτη»). Ο στατικός πυρήνας είναι ακόμη σε έλεγχο· δεν αντικαθιστά τη μελέτη του μηχανικού και οι εικόνες θα ανανεωθούν.", "items": [{"i": "structure/report", "c": "Σεισμός και ιδιομορφές", "k": "doc"}, {"i": "structure/beams", "c": "Δοκοί: ροπές, οπλισμός, αξιοποίηση", "k": "doc"}, {"i": "structure/columns", "c": "Υποστυλώματα: αξονικό, οπλισμός, αξιοποίηση", "k": "doc"}, {"i": "structure/foundation", "c": "Πεδιλοδοκοί", "k": "doc"}, {"i": "structure/plan", "c": "Ξυλότυπος 1ου ορόφου", "k": ""}]}]}, {"l": "Μηχανοστάσιο", "g": [{"l": "", "n": "Το παράθυρο «Μηχανοστάσιο» γράφει τι ζητά το δίκτυο θέρμανσης και ελέγχει αν ο εξοπλισμός το καλύπτει. Η ισχύς της πηγής, ο κυκλοφορητής και το δοχείο της εικόνας έχουν τιμές παραδείγματος: το πρόγραμμα δεν διαλέγει προϊόν, ο μηχανολόγος δίνει τα στοιχεία από το φύλλο του κατασκευαστή.", "items": [{"i": "po_plant1", "c": "Κυκλοφορητής: παροχή και μανομετρικό, βήμα προς βήμα", "k": "doc"}, {"i": "po_plant0", "c": "Πηγή: θερμικές απώλειες", "k": "doc"}, {"i": "po_plant2", "c": "Δοχείο διαστολής: όγκος", "k": "doc"}, {"i": "po_b_hyd", "c": "Υδραυλικός υπολογισμός θέρμανσης ανά κύκλωμα", "k": "doc"}]}]}, {"l": "Επιμέτρηση και τιμές", "g": [{"l": "", "n": "Οι ποσότητες βγαίνουν από το μοντέλο. Οι τιμές της εικόνας είναι τιμές παραδείγματος: το πρόγραμμα δεν έχει δικό του τιμοκατάλογο, ο επαγγελματίας βάζει τις δικές του και το σύνολο, το περιθώριο και ο ΦΠΑ υπολογίζονται.", "items": [{"i": "po_priced_total", "c": "Σύνολα ανά ενότητα, περιθώριο, ΦΠΑ", "k": "doc"}, {"i": "po_priced", "c": "Εργασίες με ποσότητα, τιμή μονάδας και σύνολο", "k": "doc"}]}]}]}, {"tabs": [{"l": "Αρχιτεκτονικά", "g": [{"l": "", "n": "", "items": [{"i": "ia_hero", "c": "Η είσοδος", "k": ""}, {"i": "ia_hero2", "c": "Η πίσω όψη", "k": ""}, {"i": "ia_doll", "c": "Όλοι οι χώροι από πάνω", "k": ""}, {"i": "ia_night", "c": "Ο φωτισμός τη νύχτα", "k": ""}, {"i": "ia_night_ext", "c": "Η ίδια σκηνή από έξω", "k": ""}, {"i": "ia_plan", "c": "Κάτοψη", "k": ""}]}]}, {"l": "Η/Μ ανά είδος", "g": [{"l": "Ηλεκτρολογικά", "n": "15 κυκλώματα · 1 πίνακας", "items": [{"i": "ia_electrical_3d", "c": "Ηλεκτρολογικά στο 3D, χωρίς τοίχους", "k": ""}, {"i": "ia_electrical_ground", "c": "Ηλεκτρολογικά: κάτοψη, ισόγειο", "k": ""}, {"i": "ia_b_front", "c": "Πρόσοψη πίνακα", "k": "doc"}, {"i": "ia_b_line", "c": "Μονογραμμικό: πίνακας και υποπίνακες", "k": "doc"}, {"i": "ia_b_circ", "c": "Κυκλώματα: ασφάλεια, διατομή, μήκος", "k": "doc"}]}, {"l": "Ύδρευση", "n": "", "items": [{"i": "ia_plumbing_3d", "c": "Ύδρευση στο 3D, χωρίς τοίχους", "k": ""}, {"i": "ia_plumbing_ground", "c": "Ύδρευση: κάτοψη, ισόγειο", "k": ""}, {"i": "ia_b_plumb0", "c": "Δίκτυο: διάμετρος, μήκος και από → προς για κάθε τμήμα", "k": "doc"}, {"i": "ia_b_plumb1", "c": "Ποσότητες ανά υλικό", "k": "doc"}]}, {"l": "Αποχέτευση", "n": "", "items": [{"i": "ia_drainage_3d", "c": "Αποχέτευση στο 3D, χωρίς τοίχους", "k": ""}, {"i": "ia_drainage_ground", "c": "Αποχέτευση: κάτοψη, ισόγειο", "k": ""}]}, {"l": "Θέρμανση", "n": "8 fan coil με αντλία θερμότητας", "items": [{"i": "ia_heating_3d", "c": "Θέρμανση στο 3D, χωρίς τοίχους", "k": ""}, {"i": "ia_heating_ground", "c": "Θέρμανση: κάτοψη, ισόγειο", "k": ""}, {"i": "ia_b_hyd", "c": "Υδραυλικός υπολογισμός: μήκος, παροχή, ταχύτητα και Δp ανά κύκλωμα", "k": "doc"}]}, {"l": "Εξαερισμός", "n": "", "items": [{"i": "ia_ventilation_3d", "c": "Εξαερισμός στο 3D, χωρίς τοίχους", "k": ""}, {"i": "ia_ventilation_ground", "c": "Εξαερισμός: κάτοψη, ισόγειο", "k": ""}]}]}, {"l": "Επιμέτρηση και τιμές", "g": [{"l": "", "n": "Οι ποσότητες βγαίνουν από το μοντέλο. Οι τιμές της εικόνας είναι τιμές παραδείγματος: το πρόγραμμα δεν έχει δικό του τιμοκατάλογο, ο επαγγελματίας βάζει τις δικές του και το σύνολο, το περιθώριο και ο ΦΠΑ υπολογίζονται.", "items": [{"i": "ia_priced_total", "c": "Σύνολα ανά ενότητα, περιθώριο, ΦΠΑ", "k": "doc"}, {"i": "ia_priced", "c": "Εργασίες με ποσότητα, τιμή μονάδας και σύνολο", "k": "doc"}, {"i": "ia_takeoff", "c": "Επιμέτρηση ανά χώρο", "k": "doc"}]}]}]}];const dlg=document.getElementById('zoom');
+document.querySelectorAll('[data-b]').forEach((root,bi)=>{const d=B[bi];let ti=0,gi=0,ii=0;
+ const tabs=root.querySelector('.tabs'),panel=root.querySelector('.panel');
+ function draw(){const t=d.tabs[ti],g=t.g[gi],it=g.items[ii];
+  [...tabs.children].forEach((b,k)=>b.setAttribute('aria-selected',k===ti));
+  panel.innerHTML=(t.g.length>1?`<div class="chipsel">`+t.g.map((x,k)=>`<button type="button" data-g="${k}" aria-pressed="${k===gi}">${x.l}</button>`).join('')+`</div>`:'')+
+   (g.n?`<p class="pnote">${t.g.length>1?`<b>${g.l}.</b> `:''}${g.n}</p>`:'')+
+   `<div class="viewer"><button type="button" class="stage ${it.k}" aria-label="Μεγέθυνση: ${it.c}"><img src="img/${it.i}.webp" alt="${it.c}"><span>${it.c}</span></button>`+
+   `<div class="rail">`+g.items.map((x,k)=>`<button type="button" data-i="${k}" aria-pressed="${k===ii}" title="${x.c}"><img src="img/${x.i}.webp" alt="${x.c}" loading="lazy"></button>`).join('')+`</div></div>`;}
+ d.tabs.forEach((t,k)=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=t.l;b.onclick=()=>{ti=k;gi=0;ii=0;draw()};tabs.appendChild(b)});
+ panel.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;
+  if(b.dataset.g!==undefined){gi=+b.dataset.g;ii=0;draw()}else if(b.dataset.i!==undefined){ii=+b.dataset.i;draw()}
+  else if(b.classList.contains('stage')){dlg.querySelector('img').src=b.querySelector('img').src;dlg.showModal()}});
+ draw();});
+dlg.addEventListener('click',ev=>{if(ev.target===dlg)dlg.close()});
+</script></body></html>
